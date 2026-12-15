@@ -104,6 +104,9 @@ COPY packages/simulator /workspace/physicalai/packages/simulator
 RUN test -x dependencies/IsaacLab/isaaclab.sh || \
     (echo "dependencies/IsaacLab is not initialized. Run 'git submodule update --init --recursive' before 'docker build'." >&2; exit 1)
 
+# `--install none`: skip the RL frameworks (rl_games, rsl-rl, skrl, sb3, ray, robomimic) that
+# `isaaclab_rl[all]` pulls in. This repo does not use them (see requirements-sim.txt), and
+# resolving ray makes pip backtrack through dozens of large wheels, which can take hours.
 RUN python -m pip install --no-deps \
         setuptools==65 \
         wheel==0.45.1 \
@@ -113,7 +116,7 @@ RUN python -m pip install --no-deps \
     && sed -i 's|-m pip install"|-m pip install --no-build-isolation"|' \
         dependencies/IsaacLab/isaaclab.sh \
     && cd dependencies/IsaacLab \
-    && ./isaaclab.sh --install
+    && ./isaaclab.sh --install none
 
 RUN python -m pip install --no-deps numpy==1.26.0
 
