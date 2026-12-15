@@ -124,4 +124,5 @@ Then use `source .venv/bin/activate` or `uv run --no-sync ...`. A plain
 | `no kernel image is available for execution on the device` | A cu126 torch is in use. Run in the container, or switch to cu128 as in section 6 |
 | `ERROR_INCOMPATIBLE_DRIVER`, no Vulkan ICD found | The host lacks `nvidia_icd.json` or the EGL vendor file; see `bash scripts/setup_brev_host.sh` |
 | Isaac Sim crashes when the renderer starts | Crashes of Isaac Sim 5.1 on a 5090 with the 580-open driver are reported on the NVIDIA forums. Use `--headless` first, then try driver 580.65.06 or the latest 580 Production Branch |
+| `Could not load libtorchcodec ... libnppicc.so.12` at the first training batch | The simulator environment's torchcodec build needs CUDA NPP libraries that a host without the CUDA toolkit lacks. Add `--dataset.video_backend=pyav` to `lerobot-train` (verified on the RTX 5090 host with `.venv-sim`: ACT trains at about 11.7 steps/s with batch size 8) |
 | PhysX is very slow or hangs during recording | PhysX fell back to the CPU, usually a missing `libcuda.so` link; see `setup_brev_host.sh` |
