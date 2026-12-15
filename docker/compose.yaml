@@ -1,0 +1,72 @@
+# Isaac Lab container for an RTX 5090 (Blackwell, sm_120) host.
+#
+# Uses the repository's Dockerfile unchanged: it is based on CUDA 12.8.1 and
+# installs torch 2.7.0+cu128, which ships sm_120 kernels, so simulation,
+# recording, rollout AND ACT training all run inside this one container.
+#
+#   cp docker/.env.example docker/.env      # fill in tokens, HOST_UID/GID
+#   docker compose -f docker/compose.yaml build
+#   docker compose -f docker/compose.yaml run --rm sim            # shell
+#   docker compose -f docker/compose.yaml run --rm sim python docker/check_gpu.py
+#
+# See docs/docker_rtx5090.md.
+name: physical-ai
+
+services:
+  sim:
+    image: ${IMAGE:-leisaac-isaaclab:latest}
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      ACCEPT_EULA: "Y"
+      OMNI_KIT_ACCEPT_EULA: "YES"
+      PRIVACY_CONSENT: "Y"
+      NVIDIA_VISIBLE_DEVICES: ${GPU:-all}
+      NVIDIA_DRIVER_CAPABILITIES: graphics,display,utility,compute,video
+      DISPLAY: ${DISPLAY:-}
+      QT_X11_NO_MITSHM: "1"
+      HOST_UID: ${HOST_UID:-1000}
+      HOST_GID: ${HOST_GID:-1000}
+    working_dir: /workspace/physicalai
+    entrypoint: ["bash", "/workspace/physicalai/docker/entrypoint.sh"]
+    command: ["bash"]
+    stdin_open: true
+    tty: true
+    network_mode: host
+    ipc: host
+    shm_size: "16gb"
+    ulimits:
+      memlock: -1
+      stack: 67108864
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ..:/workspace/physicalai
+      # Keep the host's .venv / .venv-sim out of the container.
+      - /workspace/physicalai/.venv
+      - /workspace/physicalai/.venv-sim
+      - ../datasets:/root/.cache/huggingface/lerobot
+      # Persist caches so Isaac Sim does not recompile shaders on every start
+      # and the Hugging Face / pip downloads survive `--rm`.
+      - kit-cache:/root/.cache/ov
+      - kit-data:/root/.local/share/ov
+      - nv-compute-cache:/root/.nv/ComputeCache
+      - hf-cache:/root/.cache/huggingface/hub
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - /usr/share/vulkan/icd.d:/usr/share/vulkan/icd.d:ro
+      - /etc/vulkan/icd.d:/etc/vulkan/icd.d:ro
+
+volumes:
+  kit-cache:
+  kit-data:
+  nv-compute-cache:
+  hf-cache:
