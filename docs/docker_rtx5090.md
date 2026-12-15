@@ -21,6 +21,9 @@ section 6). `python docker/check_gpu.py` checks the current environment.
   with). Blackwell GPUs need the open kernel module (`nvidia-driver-580-open`).
 - Docker and the NVIDIA Container Toolkit; install commands are in
   `docs/getting_started.md`, section 3.1.
+  Also install `docker-compose-plugin` (the `docker compose` command), which
+  that section leaves out. Use Docker from the official apt repository, not the
+  snap package, which often fails to pass the NVIDIA GPU through.
 - About 60 GB of free disk (the image is large, plus datasets and checkpoints).
 - On a shared server, your user must be in the `docker` group.
 
