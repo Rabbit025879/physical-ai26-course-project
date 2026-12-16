@@ -173,10 +173,12 @@ class CupStackingEnvCfg(SingleArmFrankaTaskEnvCfg):
                 # should cover; the evaluation files use intensity 2500-8000 and 3000-6500 K.
                 randomize_light_conditions(
                     "rect_light",
-                    intensity_range=(4500.0, 5500.0),
+                    # r1-improve: widened from r1's 4500-5500 / 5300-5900 K to cover the evaluation
+                    # ranges with a small margin. Only the light changes vs r1 (positions unchanged).
+                    intensity_range=(2000.0, 8500.0),
                     color_variation=0.0,
                     textures=[],
-                    color_temperature_range=(5300.0, 5900.0),
+                    color_temperature_range=(2800.0, 6800.0),
                 ),
                 choose_object_reference_forms(self.reference_weights),
             ],
