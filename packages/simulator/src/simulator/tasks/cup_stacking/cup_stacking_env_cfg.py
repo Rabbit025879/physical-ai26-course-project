@@ -44,7 +44,7 @@ class CupStackingSceneCfg(SingleArmFrankaTaskSceneCfg):
             usd_path=str(KITCHEN_OBJECTS_ROOT / "BlueCup" / "BlueCup.usd"),
             mass_props=MassPropertiesCfg(mass=0.1),
         ),
-        init_state=RigidObjectCfg.InitialStateCfg(pos=(8.95, 6.52, 1.0), rot=(1.0, 0.0, 0.0, 0.0)),
+        init_state=RigidObjectCfg.InitialStateCfg(pos=(8.90, 6.48, 1.0), rot=(1.0, 0.0, 0.0, 0.0)),
     )
 
     pink_cup: RigidObjectCfg = RigidObjectCfg(
@@ -53,7 +53,7 @@ class CupStackingSceneCfg(SingleArmFrankaTaskSceneCfg):
             usd_path=str(KITCHEN_OBJECTS_ROOT / "PinkCup" / "PinkCup.usd"),
             mass_props=MassPropertiesCfg(mass=0.1),
         ),
-        init_state=RigidObjectCfg.InitialStateCfg(pos=(9.07, 6.43, 1.0), rot=(1.0, 0.0, 0.0, 0.0)),
+        init_state=RigidObjectCfg.InitialStateCfg(pos=(9.10, 6.48, 1.0), rot=(1.0, 0.0, 0.0, 0.0)),
     )
 
 
@@ -156,14 +156,15 @@ class CupStackingEnvCfg(SingleArmFrankaTaskEnvCfg):
                 # Resample when the cups land closer than 11 cm (they would overlap).
                 randomize_objects_apart(
                     pose_ranges={
+                        # r1-improve2: centres = eval centres, +-0.12 m (eval uses +-0.10) for a 2 cm margin.
                         "blue_cup": {
-                            "x": (-0.05, 0.05),
-                            "y": (-0.05, 0.05),
+                            "x": (-0.12, 0.12),
+                            "y": (-0.12, 0.12),
                             "z": (0.0, 0.0),
                         },
                         "pink_cup": {
-                            "x": (0.02, 0.05),
-                            "y": (0.02, 0.05),
+                            "x": (-0.12, 0.12),
+                            "y": (-0.12, 0.12),
                             "z": (0.0, 0.0),
                         },
                     },
