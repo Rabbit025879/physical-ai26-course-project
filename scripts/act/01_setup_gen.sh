@@ -4,6 +4,12 @@
 #        scripts/act/01_setup_gen.sh --fix-blackwell -> also swap torch to the cu128 build (sm_120 GPUs)
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
+# A conda env (even base) leaks PATH/PYTHONPATH/LD_LIBRARY_PATH into the uv env; refuse to run inside one.
+if [ -n "${CONDA_PREFIX:-}" ] || [ "${CONDA_SHLVL:-0}" -gt 0 ]; then
+  echo "Conda environment is active (${CONDA_DEFAULT_ENV:-$CONDA_PREFIX}). Run 'conda deactivate' (repeat until no (env) prefix), then re-run."
+  echo "To stop base auto-activating: conda config --set auto_activate_base false"
+  exit 1
+fi
 command -v uv >/dev/null || { echo "uv missing: curl -LsSf https://astral.sh/uv/install.sh | sh"; exit 1; }
 command -v ffmpeg >/dev/null || { echo "ffmpeg missing: sudo apt-get install -y ffmpeg"; exit 1; }
 echo "--- ffmpeg AV1 decoders ---"; ffmpeg -hide_banner -decoders 2>/dev/null | grep -i av1 || echo "WARNING: no AV1 decoder in ffmpeg"

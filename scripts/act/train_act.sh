@@ -4,6 +4,12 @@
 #   e.g. scripts/act/train_act.sh physical-ai-g3/cup-stacking-smoke act_smoke 2000 8 1000
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
+# A conda env (even base) leaks PATH/PYTHONPATH/LD_LIBRARY_PATH into the uv env; refuse to run inside one.
+if [ -n "${CONDA_PREFIX:-}" ] || [ "${CONDA_SHLVL:-0}" -gt 0 ]; then
+  echo "Conda environment is active (${CONDA_DEFAULT_ENV:-$CONDA_PREFIX}). Run 'conda deactivate' (repeat until no (env) prefix), then re-run."
+  echo "To stop base auto-activating: conda config --set auto_activate_base false"
+  exit 1
+fi
 DS=$1; NAME=$2; STEPS=$3; BATCH=$4; SAVE=${5:-20000}; shift $(( $# >= 5 ? 5 : $# ))
 [ -n "${VIRTUAL_ENV:-}" ] || source .venv/bin/activate
 
