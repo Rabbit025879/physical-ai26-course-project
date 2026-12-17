@@ -47,8 +47,11 @@ _GRIPPER_DOWN_ROLL_W = math.pi
 _GRIPPER_DOWN_PITCH_W = 0.0
 _GRIPPER_DOWN_YAW_OFFSET_RANGE = (-0.15, 0.15)
 
-_SUCCESS_X_RANGE = (-0.05, 0.05)
-_SUCCESS_Y_RANGE = (-0.05, 0.05)
+# Same criterion as the task's `success` term (cup_stacking_env_cfg.py: xy_tolerance 0.02,
+# z_range 0.08-0.10), so only episodes that pass the graded check are saved.
+_SUCCESS_X_RANGE = (-0.02, 0.02)
+_SUCCESS_Y_RANGE = (-0.02, 0.02)
+_SUCCESS_Z_RANGE = (0.08, 0.10)
 
 _FRANKA_REST_JOINT_POS = {
     "panda_joint1": 0.0,
@@ -130,7 +133,7 @@ class CupStackingStateMachine(StateMachineBase):
         self._event: int = 0
         self._events_dt = [
             160,  # Phase 0: Move above the blue cup
-            80,  # Phase 1: Approach down to the blue cup
+            160,  # Phase 1: Approach down to the blue cup (was 80: did not converge at far reach, so the grasp pushed the cup)
             20,  # Phase 2: Close gripper to grasp
             100,  # Phase 3: Lift blue cup upward
             120,  # Phase 4: Move blue cup above the pink cup
@@ -186,6 +189,8 @@ class CupStackingStateMachine(StateMachineBase):
         done = torch.logical_and(done, blue_cup_pos[:, 0] > pink_cup_pos[:, 0] + _SUCCESS_X_RANGE[0])
         done = torch.logical_and(done, blue_cup_pos[:, 1] < pink_cup_pos[:, 1] + _SUCCESS_Y_RANGE[1])
         done = torch.logical_and(done, blue_cup_pos[:, 1] > pink_cup_pos[:, 1] + _SUCCESS_Y_RANGE[0])
+        done = torch.logical_and(done, blue_cup_pos[:, 2] >= pink_cup_pos[:, 2] + _SUCCESS_Z_RANGE[0])
+        done = torch.logical_and(done, blue_cup_pos[:, 2] <= pink_cup_pos[:, 2] + _SUCCESS_Z_RANGE[1])
         return done
 
     def check_success(self, env) -> bool:
