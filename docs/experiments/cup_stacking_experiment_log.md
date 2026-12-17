@@ -207,7 +207,37 @@ g3 版模擬器驗證（16 次，藍杯限制在角落格）：每集 705 幀（
 
 ---
 
-## 9. 下一步
+## 9. 事先約定的規則（在看到 r1-improve3 / DART 結果之前寫下，2026-12-17）
+
+**訓練資料**：只排除評分不通過的集數（QC 的 `success` 問題）。「夾前推動」「粉杯碰動」「不一致」只當參考，不排除
+（它們仍是成功的示範，排除會讓資料量與涵蓋率跟著變）。
+
+**訓練設定**：固定 `scripts/act/train_act.sh` 的設定（ACT、chunk 100、batch 32、100k 步、seed 1000），
+一輪只改資料。
+
+**評測與選模型**：
+- 每個模型評測 seed 42（公開評測）與 seed 7（保留），各 50 局：`scripts/flywheel/eval_model.sh`。
+- 選 checkpoint、選推論設定（`--policy_action_horizon`）**只看 seed 7**；seed 42 只用來回報。
+- 比較兩個模型用逐局配對（McNemar，`scripts/analysis/eval_summary.py`），p < 0.05 才說「比較好」。
+
+**假設**：
+- H1：r1-improve3（補齊角落 + 調整後的狀態機）在 seed 7 贏過 r1-improve2，主要差在藍杯遠側角落格。
+- H2：DART 版本（同設定加 0.01 rad 擾動）的失敗中「沒夾起來」與「放歪」比例下降。
+- H3：同一個 r1-improve2 模型，推論步數 100 → 50 / 20 時成功率不下降，且「沒夾起來」減少。
+
+## 10. 新增的流程工具
+
+| 工具 | 用途 |
+|---|---|
+| `scripts/flywheel/record_dataset.sh` | 一輪資料：錄製 → 補缺口 → QC → verify → 資料說明（固定 g3 任務、明確 seed） |
+| `scripts/flywheel/eval_model.sh` | 評測一個模型的多個 seed，存圖與失敗分類，登記到 `outputs/eval_runs.tsv` |
+| `scripts/analysis/eval_summary.py` | 成功率 + 信賴區間、各格成功率、失敗類型、逐局配對比較 |
+| `scripts/datagen/dataset_card.py` | 把錄製來源（commit、任務、狀態機、seed、QC）寫進 `meta/g3_provenance.json` 與 HF 說明頁 |
+| `scripts/rollout_save_frames.py` 的 `outcomes.jsonl` | 每局失敗類型：沒夾起來 / 掉落 / 放歪 / 時間到還拿著，以及是否撞到粉杯 |
+
+---
+
+## 11. 下一步
 
 1. r1-improve3：新版狀態機錄 400 次 → 自動補缺口 → QC → verify → 訓練 ACT → 評測，與 r1-improve2 比較。
 2. DART 版本：與 r1-improve3 相同設定加 0.01 rad 擾動，訓練後比較評測，看是否更能從偏差中恢復。

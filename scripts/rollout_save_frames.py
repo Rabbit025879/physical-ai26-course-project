@@ -687,6 +687,78 @@ class RolloutFrameSaver:
         return path
 
 
+class EpisodeOutcomeTracker:
+    """Tracks the cups of every env during a round, to classify HOW each episode ended (g3 addition).
+
+    Per episode it keeps the start positions, the highest blue-cup z, the largest pink-cup
+    displacement, and the positions just before the episode ended (read before the step
+    that ends it, since Isaac Lab auto-resets the env inside that step). write() appends
+    one JSON line per episode to <save_frames_dir>/outcomes.jsonl, with an outcome label:
+
+      succeeded         success term fired
+      never_lifted      blue cup never rose 2 cm above its start (grasp failed)
+      held_at_timeout   blue cup still in the air when time ran out
+      off_centre_on_pink  blue cup resting on the pink cup but outside the 2 cm xy tolerance
+      dropped           blue cup was lifted but ended on the table
+    plus knocked_pink = true when the pink cup moved more than 2 cm.
+    """
+
+    LIFT_M, PINK_MOVED_M = 0.02, 0.02
+    # Cups are spawned slightly above the table and settle in the first frames, so the
+    # reference ("start") positions are taken after this many steps.
+    SETTLE_STEPS = 30
+
+    def __init__(self, path: str, blue: str = "blue_cup", pink: str = "pink_cup"):
+        self.path, self.blue, self.pink = path, blue, pink
+
+    def _positions(self, env) -> tuple[torch.Tensor, torch.Tensor]:
+        return env.scene[self.blue].data.root_pos_w.clone(), env.scene[self.pink].data.root_pos_w.clone()
+
+    def start_round(self, env) -> None:
+        self.blue_start, self.pink_start = self._positions(env)
+        self.blue_max_z = self.blue_start[:, 2].clone()
+        self.pink_max_move = torch.zeros(env.num_envs, device=self.blue_start.device)
+        self.blue_last, self.pink_last = self.blue_start.clone(), self.pink_start.clone()
+        self.steps = 0
+
+    def before_step(self, env, active: torch.Tensor) -> None:
+        """Record the state of the still-running envs; the values of finished envs stay frozen."""
+        blue, pink = self._positions(env)
+        self.steps += 1
+        if self.steps == self.SETTLE_STEPS:  # settled reference positions (see SETTLE_STEPS)
+            self.blue_start[active], self.pink_start[active] = blue[active], pink[active]
+            self.blue_max_z[active] = blue[active, 2]
+            self.pink_max_move[active] = 0.0
+        self.blue_last[active], self.pink_last[active] = blue[active], pink[active]
+        self.blue_max_z[active] = torch.maximum(self.blue_max_z[active], blue[active, 2])
+        move = torch.linalg.norm(pink[:, :2] - self.pink_start[:, :2], dim=1)
+        self.pink_max_move[active] = torch.maximum(self.pink_max_move[active], move[active])
+
+    def write(self, env_id: int, episode: int, status: str) -> None:
+        b0, b, p = self.blue_start[env_id], self.blue_last[env_id], self.pink_last[env_id]
+        lifted = float(self.blue_max_z[env_id] - b0[2]) > self.LIFT_M
+        off = (b - p).tolist()
+        if status == "succeeded":
+            outcome = "succeeded"
+        elif not lifted:
+            outcome = "never_lifted"
+        elif float(b[2] - b0[2]) > 0.03 and float(b[2] - p[2]) > 0.11:
+            outcome = "held_at_timeout"
+        elif 0.05 < off[2] < 0.12:
+            outcome = "off_centre_on_pink"
+        else:
+            outcome = "dropped"
+        record = {
+            "episode": episode, "status": status, "outcome": outcome,
+            "knocked_pink": float(self.pink_max_move[env_id]) > self.PINK_MOVED_M,
+            "blue_max_lift": round(float(self.blue_max_z[env_id] - b0[2]), 4),
+            "pink_max_move": round(float(self.pink_max_move[env_id]), 4),
+            "final_blue_minus_pink": [round(v, 4) for v in off],
+        }
+        with open(self.path, "a") as f:
+            f.write(_json.dumps(record) + "\n")
+
+
 def reset_rollout_round(env, episode_start: int):
     """Reset a round with factors keyed by counted episode id.
 
@@ -780,6 +852,9 @@ def main():
 
     setup_dual_viewports()
 
+    outcome_tracker = (
+        EpisodeOutcomeTracker(os.path.join(args_cli.save_frames_dir, "outcomes.jsonl")) if args_cli.save_frames_dir else None
+    )
     frame_saver = (
         RolloutFrameSaver(args_cli.save_frames_dir, args_cli.save_frames_every, list(camera_infos))
         if args_cli.save_frames_dir
@@ -835,6 +910,9 @@ def main():
         done_mask[batch:] = True
         if frame_saver is not None:
             frame_saver.start_round(num_envs)
+        if outcome_tracker is not None:
+            with torch.inference_mode():
+                outcome_tracker.start_round(env)
         step = 0
 
         while simulation_app.is_running():
@@ -847,6 +925,8 @@ def main():
                     obs_dict["policy"], language_instruction
                 )
                 actions = policy.get_action(policy_obs_dict).to(env.device)
+                if outcome_tracker is not None:
+                    outcome_tracker.before_step(env, ~done_mask)
                 if frame_saver is not None:
                     frame_saver.observe(policy_obs_dict, step, ~done_mask)
                     obs_before_step = {k: policy_obs_dict[k].clone() for k in frame_saver.camera_keys}
@@ -870,6 +950,8 @@ def main():
             rollout_log.write_episode(episodes_done + e, status, round_factors[e], instruction)
             if frame_saver is not None:
                 frame_saver.write(e, episodes_done + e, status)
+            if outcome_tracker is not None:
+                outcome_tracker.write(e, episodes_done + e, status)
         rollout_log.flush()
 
         round_success = int(success_mask[:batch].sum().item())
