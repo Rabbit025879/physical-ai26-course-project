@@ -157,13 +157,13 @@ class CupStackingEnvCfg(SingleArmFrankaTaskEnvCfg):
                 randomize_objects_apart(
                     pose_ranges={
                         "blue_cup": {
-                            "x": (-0.05, 0.05),
-                            "y": (-0.05, 0.05),
+                            "x": (-0.145, 0.045),
+                            "y": (-0.135, 0.055),
                             "z": (0.0, 0.0),
                         },
                         "pink_cup": {
-                            "x": (0.02, 0.05),
-                            "y": (0.02, 0.05),
+                            "x": (-0.065, 0.125),
+                            "y": (-0.045, 0.145),
                             "z": (0.0, 0.0),
                         },
                     },
