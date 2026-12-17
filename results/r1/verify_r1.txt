@@ -1,0 +1,50 @@
+Store   : stores/cup-stacking-r1
+Spec    : object_pose  (/home/jerry/physical-ai26-course-project/my_specs/object_pose.ttl)
+Episodes: 79
+
+[blue_cup] x=8.800..9.000  y=6.380..6.580  covered 5/16 cells (>= 5 each)
+
+[pink_cup] x=9.000..9.200  y=6.380..6.580  covered 2/16 cells (>= 5 each)
+
+VIOLATION 'blue_cup' cell (i=0, j=0) x=[8.8, 8.85] y=[6.38, 6.43] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/0]
+VIOLATION 'blue_cup' cell (i=0, j=1) x=[8.8, 8.85] y=[6.43, 6.48] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/4]
+VIOLATION 'blue_cup' cell (i=0, j=2) x=[8.8, 8.85] y=[6.48, 6.53] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/8]
+VIOLATION 'blue_cup' cell (i=0, j=3) x=[8.8, 8.85] y=[6.53, 6.58] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/12]
+VIOLATION 'blue_cup' cell (i=1, j=0) x=[8.85, 8.9] y=[6.38, 6.43] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/1]
+VIOLATION 'blue_cup' cell (i=1, j=1) x=[8.85, 8.9] y=[6.43, 6.48] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/5]
+VIOLATION 'blue_cup' cell (i=1, j=2) x=[8.85, 8.9] y=[6.48, 6.53] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/9]
+VIOLATION 'blue_cup' cell (i=1, j=3) x=[8.85, 8.9] y=[6.53, 6.58] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/13]
+VIOLATION 'blue_cup' cell (i=2, j=0) x=[8.9, 8.95] y=[6.38, 6.43] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/2]
+VIOLATION 'blue_cup' cell (i=3, j=0) x=[8.95, 9] y=[6.38, 6.43] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/3]
+          ... and 15 more VIOLATION lines (all of them are in findings/*.ttl in the store)
+WARNING   Episode 38: initial position of 'blue_cup' at (9.000607, 6.507185) is outside the required area; it does not count toward coverage  [cup-stacking-r1]
+WARNING   Episode 67: initial position of 'blue_cup' at (9.003963, 6.536998) is outside the required area; it does not count toward coverage  [cup-stacking-r1]
+WARNING   Episode 72: initial position of 'blue_cup' at (9.004526, 6.523344) is outside the required area; it does not count toward coverage  [cup-stacking-r1]
+WARNING   Episode 75: initial position of 'blue_cup' at (9.003524, 6.513527) is outside the required area; it does not count toward coverage  [cup-stacking-r1]
+
+RESULT: coverage spec NOT met
+
+================================================================================
+
+Store   : stores/cup-stacking-r1
+Spec    : image_augmentation  (/home/jerry/physical-ai26-course-project/my_specs/image_augmentation.ttl)
+Episodes: 79
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 1/9 cells (>= 10 each)
+
+VIOLATION 'rect_light' cell (i=0, j=0) intensity=[2500, 4333.33] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/0]
+VIOLATION 'rect_light' cell (i=1, j=0) intensity=[4333.33, 6166.67] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/1]
+VIOLATION 'rect_light' cell (i=2, j=0) intensity=[6166.67, 8000] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/2]
+VIOLATION 'rect_light' cell (i=0, j=1) intensity=[2500, 4333.33] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/3]
+VIOLATION 'rect_light' cell (i=1, j=1) intensity=[4333.33, 6166.67] temperature=[4166.67, 5333.33] K has 3 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/4]
+VIOLATION 'rect_light' cell (i=2, j=1) intensity=[6166.67, 8000] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/5]
+VIOLATION 'rect_light' cell (i=0, j=2) intensity=[2500, 4333.33] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/6]
+VIOLATION 'rect_light' cell (i=2, j=2) intensity=[6166.67, 8000] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 10  [spec/image_augmentation/rect_light_requirement/cell/8]
+
+RESULT: coverage spec NOT met
+
+Findings written to stores/cup-stacking-r1/findings/
+Figures written to stores/cup-stacking-r1/figures/ (3):
+  stores/cup-stacking-r1/figures/object_pose__blue_cup.png
+  stores/cup-stacking-r1/figures/object_pose__pink_cup.png
+  stores/cup-stacking-r1/figures/image_augmentation__rect_light.png
