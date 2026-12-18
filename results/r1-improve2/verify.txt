@@ -1,0 +1,53 @@
+Store   : stores/cup-stacking-r1-improve2
+Spec    : object_pose  (/home/jerry/physical-ai26-course-project/my_specs/object_pose.ttl)
+Episodes: 190
+
+[blue_cup] x=8.800..9.000  y=6.380..6.580  covered 13/16 cells (>= 5 each)
+
+[pink_cup] x=9.000..9.200  y=6.380..6.580  covered 15/16 cells (>= 5 each)
+
+VIOLATION 'blue_cup' cell (i=0, j=2) x=[8.8, 8.85] y=[6.48, 6.53] has 3 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/8]
+VIOLATION 'blue_cup' cell (i=0, j=3) x=[8.8, 8.85] y=[6.53, 6.58] has 0 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/12]
+VIOLATION 'blue_cup' cell (i=1, j=3) x=[8.85, 8.9] y=[6.53, 6.58] has 2 episode(s); needs at least 5  [spec/object_pose/blue_cup_grid/cell/13]
+VIOLATION 'pink_cup' cell (i=3, j=3) x=[9.15, 9.2] y=[6.53, 6.58] has 3 episode(s); needs at least 5  [spec/object_pose/pink_cup_grid/cell/15]
+WARNING   Episode 0: initial position of 'blue_cup' at (8.876291, 6.373562) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 104: initial position of 'pink_cup' at (9.215288, 6.575555) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 106: initial position of 'pink_cup' at (9.207731, 6.423244) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 108: initial position of 'blue_cup' at (8.846149, 6.368133) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 108: initial position of 'pink_cup' at (9.138494, 6.371042) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 10: initial position of 'blue_cup' at (9.022226, 6.510934) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 10: initial position of 'pink_cup' at (9.14819, 6.369494) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 114: initial position of 'pink_cup' at (9.056505, 6.37178) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 116: initial position of 'blue_cup' at (9.010001, 6.402996) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 125: initial position of 'pink_cup' at (9.145877, 6.36624) is outside the required area; it does not count toward coverage  [cup-stacking-r1-improve2]
+          ... and 90 more WARNING lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec NOT met
+
+================================================================================
+
+Store   : stores/cup-stacking-r1-improve2
+Spec    : image_augmentation  (/home/jerry/physical-ai26-course-project/my_specs/image_augmentation.ttl)
+Episodes: 190
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 9/9 cells (>= 10 each)
+
+WARNING   Episode 100: light 'rect_light' at intensity 8182.658691, 6576.631836 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 103: light 'rect_light' at intensity 5639.746094, 6532.177734 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 105: light 'rect_light' at intensity 3447.759521, 2967.643555 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 106: light 'rect_light' at intensity 2466.300293, 3976.501953 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 107: light 'rect_light' at intensity 8044.391113, 5511.905762 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 10: light 'rect_light' at intensity 7413.550781, 6579.786621 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 113: light 'rect_light' at intensity 5842.055176, 6616.586914 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 117: light 'rect_light' at intensity 2396.203369, 5326.799316 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 134: light 'rect_light' at intensity 7548.104492, 6777.762695 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+WARNING   Episode 13: light 'rect_light' at intensity 8237.162109, 6544.0625 K is outside the required ranges; it does not count toward coverage  [cup-stacking-r1-improve2]
+          ... and 49 more WARNING lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec met
+
+Findings written to stores/cup-stacking-r1-improve2/findings/
+Figures written to stores/cup-stacking-r1-improve2/figures/ (3):
+  stores/cup-stacking-r1-improve2/figures/object_pose__blue_cup.png
+  stores/cup-stacking-r1-improve2/figures/object_pose__pink_cup.png
+  stores/cup-stacking-r1-improve2/figures/image_augmentation__rect_light.png
