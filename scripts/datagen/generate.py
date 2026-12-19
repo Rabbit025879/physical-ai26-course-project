@@ -75,6 +75,14 @@ parser.add_argument(
     "cup stacking (move above the blue cup, lift, move above the pink cup); grasp and place stay noise-free "
     "because they need millimetre accuracy, so the expert recovers before them.",
 )
+parser.add_argument(
+    "--dart_clean_tail_steps",
+    type=int,
+    default=0,
+    help="DART: the last N steps of every noisy phase run clean, so the expert re-aligns before the next "
+    "phase. 0 (default) keeps the old behaviour. Use e.g. --dart_phases 0,1 --dart_clean_tail_steps 60 to "
+    "perturb the approach and descent above the blue cup but grasp from a corrected pose.",
+)
 
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
@@ -425,7 +433,11 @@ def main():
                     if dart_noise is not None:
                         # The recorder stores env.recorded_action_override (clean) instead of the executed action.
                         env.recorded_action_override = actions.clone()
-                        if sm._event in dart_phases:
+                        in_clean_tail = (
+                            args_cli.dart_clean_tail_steps > 0
+                            and sm._step_count >= sm._events_dt[sm._event] - args_cli.dart_clean_tail_steps
+                        )
+                        if sm._event in dart_phases and not in_clean_tail:
                             actions = dart_noise.perturb(actions)
                         else:
                             dart_noise.reset()  # precise phase: execute the clean action, restart noise from zero

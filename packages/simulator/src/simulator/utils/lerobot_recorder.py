@@ -156,6 +156,13 @@ def _make_recorder_manager_class():
                 self._env_steps_record[env_id] += 1
                 if self._env_steps_record[env_id] <= self._skip_frames:
                     continue
+                # DAgger takeover (scripts/datagen/dagger_takeover.py): env.record_env_mask[env_id] False
+                # means this env's step is not part of the demo (the policy is still driving, or the
+                # expert already finished), so no frame is added. Unset (None) = record every env.
+                record_mask = getattr(env, "record_env_mask", None)
+                if record_mask is not None and not bool(record_mask[env_id]):
+                    self._episodes[env_id]._data.clear()
+                    continue
                 frame = env.cfg.build_lerobot_frame(self._episodes[env_id], self._dataset_cfg)
                 # DART (scripts/datagen/generate.py --dart_noise_std): the env executed a perturbed
                 # action, but the dataset must keep the state machine's clean action for this step.
