@@ -22,3 +22,20 @@ Paired McNemar (exact), same scenes:
 - seed 7 vs r1-improve2 h100: 19 vs 6, p=0.015; vs r1-improve3 h100: 13 vs 6, p=0.17; vs r1-improve2 h50: 13 vs 7, p=0.26
 Failures: seed 7 never_lifted 5, dropped 3, held_at_timeout 1; seed 42 never_lifted 8.
 Not yet run: r1-improve2 h50 on seed 42 and r1-improve3 h100 on seed 42 (needed to separate data vs horizon on seed 42).
+
+## Seed 42 ablation: data x horizon (2x2, same 50 scenes)
+
+|               | h100  | h50   |
+|---------------|-------|-------|
+| r1-improve2   | 28/50 | 33/50 |
+| r1-improve3   | 31/50 | 42/50 |
+
+Files: r1-improve3_eval_seed42.jsonl (h100), ../r1-improve2/r1-improve2_h50_eval_seed42.jsonl, plus *_outcomes.jsonl.
+Paired exact McNemar (new wins / new losses, p):
+- data at h100: 9/6, p=0.61; data at h50: 11/2, p=0.023
+- horizon for r1-improve2: 5/0, p=0.063; horizon for r1-improve3: 11/0, p=0.001
+- pooled seeds 7+42: data at h50 24/9, p=0.014; horizon for r1-improve3 24/6, p=0.0014; data at h100 18/9, p=0.12
+Reading: both changes help, and they help more together than apart (the r1-improve3 data gains
+mostly when the policy replans every 50 steps). Caveat: one training run (seed 1000) per dataset,
+so the data effect also contains training-seed variance; h50 was picked on seed 7.
+Failures: r1-improve2 h50 = 17 never_lifted; r1-improve3 h100 = 17 never_lifted + 2 dropped.
