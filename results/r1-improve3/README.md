@@ -50,3 +50,9 @@ Failures: r1-improve2 h50 = 17 never_lifted; r1-improve3 h100 = 17 never_lifted 
   (outputs/rollout/20261217-143712.jsonl). Seed 42 results slightly favour r1-improve3; seed 7 is clean.
 - One training run (seed 1000) per dataset; a seed-2000 retrain of r1-improve3 is running to measure training noise.
 Full write-up: docs/experiments/cup_stacking_experiment_log.md sections 3b-3d and 9.
+
+## Eval noise (rerun, 2026-12-19)
+
+Same model, seed 7, h50, rerun: 41/50 -> 39/50; 8/50 episodes flip (3 fail->ok, 5 ok->fail, McNemar p=0.73).
+File: r1-improve3_h50_eval_seed7_rerun.jsonl (+ _outcomes). Per-episode outcomes are stochastic (GPU physics),
+so only compare totals / paired tests; per-episode or per-cell stories are mostly noise.
