@@ -39,3 +39,14 @@ Reading: both changes help, and they help more together than apart (the r1-impro
 mostly when the policy replans every 50 steps). Caveat: one training run (seed 1000) per dataset,
 so the data effect also contains training-seed variance; h50 was picked on seed 7.
 Failures: r1-improve2 h50 = 17 never_lifted; r1-improve3 h100 = 17 never_lifted + 2 dropped.
+
+## How strong is each claim (2026-12-19)
+
+- Confirmatory: h50 beats h100 for r1-improve3 (horizon chosen on seed 7, confirmed on seed 42: 11/0, p=0.001);
+  "r1-improve3 + h50" beats r1-improve2 h100.
+- Pre-registered H1 (seed 7, h100, r1-improve3 > r1-improve2): NOT supported (9/3, p=0.146).
+- Exploratory only: the data effect at h50 (pooled p=0.014), the data x horizon interaction, per-cell gains.
+- Leakage: 11 of the 203 r1-improve3 episodes were gap-filled using the failed cells of a seed-42 eval
+  (outputs/rollout/20261217-143712.jsonl). Seed 42 results slightly favour r1-improve3; seed 7 is clean.
+- One training run (seed 1000) per dataset; a seed-2000 retrain of r1-improve3 is running to measure training noise.
+Full write-up: docs/experiments/cup_stacking_experiment_log.md sections 3b-3d and 9.
