@@ -81,6 +81,8 @@ def compare(path_a: str, path_b: str) -> dict:
             sys.exit(f"header has no {key}; cannot check pairing\n  {path_a}\n  {path_b}")
         if ha.get(key) != hb.get(key):
             sys.exit(f"not paired: {key} differs ({ha.get(key)} vs {hb.get(key)})\n  {path_a}\n  {path_b}")
+    if ha.get("perturbation") != hb.get("perturbation"):  # perturbation test settings (absent = none)
+        sys.exit(f"not paired: perturbation settings differ\n  {path_a}\n  {path_b}")
     if set(ea) != set(eb):
         sys.exit(f"not paired: different episode indices ({len(ea)} vs {len(eb)})\n  {path_a}\n  {path_b}")
     for i in ea:

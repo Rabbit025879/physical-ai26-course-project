@@ -183,6 +183,21 @@ parser.add_argument(
     ),
 )
 parser.add_argument(
+    "--perturb_std",
+    type=float,
+    default=0.0,
+    help=(
+        "Optional (g3 addition, off by default): perturbation test. Add temporally correlated noise"
+        " (AR(1), the same process as DART recording) with this std in rad to the 7 arm joint targets the"
+        " policy outputs, during the first --perturb_steps steps of every episode; the gripper is never"
+        " perturbed. The noise depends only on --perturb_seed and the episode index, so two policies"
+        " evaluated with the same settings get identical noise. 0 = off (normal rollout)."
+    ),
+)
+parser.add_argument("--perturb_steps", type=int, default=240, help="Steps perturbed per episode (240 = 4 s at 60 Hz).")
+parser.add_argument("--perturb_smoothing", type=float, default=0.9, help="AR(1) coefficient of the perturbation noise.")
+parser.add_argument("--perturb_seed", type=int, default=None, help="Seed of the perturbation noise; defaults to --seed.")
+parser.add_argument(
     "--save_frames_every",
     type=int,
     default=120,
@@ -197,6 +212,7 @@ app_launcher = AppLauncher(vars(args_cli))
 simulation_app = app_launcher.app
 
 import inspect
+import math
 import os
 import time
 import traceback
@@ -615,10 +631,39 @@ def open_rollout_log(env_cfg, task_id: str, env) -> RolloutLogWriter:
         "robot_base": asset_pose(env.scene, "robot"),
         "fixed_objects": {name: asset_pose(env.scene, name) for name in getattr(env_cfg, "fixed_object_names", [])},
     }
+    if args_cli.perturb_std > 0:  # g3: only present in perturbation-test logs
+        header["perturbation"] = {
+            "std_rad": args_cli.perturb_std, "steps": args_cli.perturb_steps,
+            "smoothing": args_cli.perturb_smoothing, "seed": perturbation_seed(),
+            "dims": "arm joints 1-7",
+        }
     writer = RolloutLogWriter(path, header)
     print(f"[rollout] per-episode log: {writer.path}", flush=True)
 
     return writer
+
+
+def perturbation_seed() -> int:
+    return args_cli.seed if args_cli.perturb_seed is None else args_cli.perturb_seed
+
+
+def perturbation_noise(first_episode: int, num_envs: int, device) -> torch.Tensor:
+    """AR(1) noise (steps, num_envs, 7) for one round (g3 perturbation test).
+
+    n_t = s * n_{t-1} + sqrt(1 - s^2) * std * xi_t, n_{-1} = 0. Env e of the round gets the noise of
+    episode first_episode + e, drawn from its own generator, so the noise of an episode depends only
+    on the perturbation seed and the episode index, not on the policy or on the round layout.
+    """
+    s, std, steps = args_cli.perturb_smoothing, args_cli.perturb_std, args_cli.perturb_steps
+    out = torch.zeros(steps, num_envs, 7)
+    for e in range(num_envs):
+        gen = torch.Generator().manual_seed(perturbation_seed() * 1_000_003 + first_episode + e)
+        xi = torch.randn(steps, 7, generator=gen)
+        n = torch.zeros(7)
+        for t in range(steps):
+            n = s * n + math.sqrt(1.0 - s * s) * std * xi[t]
+            out[t, e] = n
+    return out.to(device)
 
 
 class RolloutFrameSaver:
@@ -914,6 +959,8 @@ def main():
             with torch.inference_mode():
                 outcome_tracker.start_round(env)
         step = 0
+        noise = (perturbation_noise(episodes_done, num_envs, env.device)
+                 if args_cli.perturb_std > 0 else None)
 
         while simulation_app.is_running():
             with torch.inference_mode():
@@ -925,6 +972,9 @@ def main():
                     obs_dict["policy"], language_instruction
                 )
                 actions = policy.get_action(policy_obs_dict).to(env.device)
+                if noise is not None and step < noise.shape[0]:
+                    actions = actions.clone()
+                    actions[:, :7] += noise[step]
                 if outcome_tracker is not None:
                     outcome_tracker.before_step(env, ~done_mask)
                 if frame_saver is not None:
