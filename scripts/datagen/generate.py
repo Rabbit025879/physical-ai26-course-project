@@ -50,6 +50,39 @@ parser.add_argument("--quality", action="store_true", help="Whether to enable qu
 parser.add_argument("--use_lerobot_recorder", action="store_true", help="Whether to use lerobot recorder.")
 parser.add_argument("--lerobot_dataset_repo_id", type=str, default=None, help="Lerobot Dataset repository ID.")
 parser.add_argument("--lerobot_dataset_fps", type=int, default=60, help="Lerobot Dataset frames per second (one frame per env.step at 60 Hz).")
+# DART (Laskey et al. 2017, "DART: Noise Injection for Robust Imitation Learning"):
+# execute a perturbed action but record the state machine's clean action, so the
+# dataset shows how the expert recovers from states slightly off its own path.
+parser.add_argument(
+    "--dart_noise_std",
+    type=float,
+    default=0.0,
+    help="DART: std (rad) of the noise added to the executed arm joint targets; 0 (default) disables DART. "
+    "The recorded action stays the state machine's clean action.",
+)
+parser.add_argument(
+    "--dart_noise_smoothing",
+    type=float,
+    default=0.9,
+    help="DART: low-pass factor in [0, 1) for temporally correlated noise "
+    "(noise_t = s * noise_{t-1} + sqrt(1 - s^2) * N(0, std)); 0 gives white noise.",
+)
+parser.add_argument(
+    "--dart_phases",
+    type=str,
+    default="0,3,4",
+    help="DART: comma-separated state-machine phases that get noise. Default 0,3,4 = the free-space moves of "
+    "cup stacking (move above the blue cup, lift, move above the pink cup); grasp and place stay noise-free "
+    "because they need millimetre accuracy, so the expert recovers before them.",
+)
+parser.add_argument(
+    "--dart_clean_tail_steps",
+    type=int,
+    default=0,
+    help="DART: the last N steps of every noisy phase run clean, so the expert re-aligns before the next "
+    "phase. 0 (default) keeps the old behaviour. Use e.g. --dart_phases 0,1 --dart_clean_tail_steps 60 to "
+    "perturb the approach and descent above the blue cup but grasp from a corrected pose.",
+)
 
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
@@ -66,13 +99,17 @@ from isaaclab.managers import DatasetExportMode, TerminationTermCfg
 from isaaclab_tasks.utils import parse_env_cfg
 from leisaac.enhance.managers import EnhanceDatasetExportMode, StreamingRecorderManager
 
+from simulator.datagen.dart_noise import DartActionNoise
 from simulator.datagen.state_machine.cup_stacking import CupStackingStateMachine
+from simulator.datagen.state_machine.cup_stacking_tuned import CupStackingTunedStateMachine
 from simulator.datagen.state_machine.cutlery_arrangement import CutleryArrangementStateMachine
 from simulator.datagen.state_machine.toy_blocks_collection import ToyBlocksCollectionStateMachine
 
 # Maps gym task id → (StateMachineClass, device_type)
 TASK_REGISTRY = {
     "HCIS-CupStacking-SingleArm-v0": (CupStackingStateMachine, "keyboard"),
+    # g3 variant: wider cup positions / lighting + tuned state machine (cup_stacking_tuned.py)
+    "HCIS-CupStacking-SingleArm-g3-v0": (CupStackingTunedStateMachine, "keyboard"),
     "HCIS-ToyBlocksCollection-SingleArm-v0": (ToyBlocksCollectionStateMachine, "keyboard"),
     "HCIS-CutleryArrangement-SingleArm-v0": (CutleryArrangementStateMachine, "keyboard"),
 }
@@ -180,6 +217,11 @@ def _replace_recorder_manager(env, env_cfg, args_cli):
 # Objects sit at object_z ≈ 0.05; anything under the table surface trips this.
 _FALL_THRESHOLD_Z: float = 0.0
 
+# DART noise generator, created in main() when --dart_noise_std > 0 (None otherwise).
+dart_noise: DartActionNoise | None = None
+# State-machine phases (sm._event values) in which DART noise is applied.
+dart_phases: set[int] = {int(p) for p in args_cli.dart_phases.split(",") if p.strip()}
+
 
 def _any_object_fell(env, object_names, z_threshold: float) -> bool:
     """Return True if any named scene object has root_pos_w.z below z_threshold."""
@@ -252,6 +294,8 @@ def _on_episode_done(
     # episode is flushed to parquet/video before leaving the loop.
     env.reset()
     sm.reset()
+    if dart_noise is not None:
+        dart_noise.reset()
     auto_terminate(env, False)
 
     # This round ran episodes next_episode_idx .. next_episode_idx + num_envs - 1.
@@ -299,6 +343,21 @@ def main():
 
     if hasattr(env, "initialize"):
         env.initialize()
+
+    global dart_noise
+    if args_cli.dart_noise_std > 0:
+        # Perturb the 7 arm joint targets; the 8th dimension (gripper command) stays clean.
+        dart_noise = DartActionNoise(
+            num_envs=env.num_envs,
+            action_dim=env.action_manager.total_action_dim,
+            num_noisy_dims=7,
+            std=args_cli.dart_noise_std,
+            smoothing=args_cli.dart_noise_smoothing,
+            device=env.device,
+        )
+        print(f"[DART] executed arm targets get noise std={args_cli.dart_noise_std} rad, "
+              f"smoothing={args_cli.dart_noise_smoothing}, in phases {sorted(dart_phases)}; "
+              f"the clean state-machine action is recorded.")
 
     # one-time state machine setup (e.g. FK calibration)
     sm = SMClass()
@@ -371,6 +430,17 @@ def main():
 
                     sm.pre_step(env)
                     actions = sm.get_action(env)
+                    if dart_noise is not None:
+                        # The recorder stores env.recorded_action_override (clean) instead of the executed action.
+                        env.recorded_action_override = actions.clone()
+                        in_clean_tail = (
+                            args_cli.dart_clean_tail_steps > 0
+                            and sm._step_count >= sm._events_dt[sm._event] - args_cli.dart_clean_tail_steps
+                        )
+                        if sm._event in dart_phases and not in_clean_tail:
+                            actions = dart_noise.perturb(actions)
+                        else:
+                            dart_noise.reset()  # precise phase: execute the clean action, restart noise from zero
                     env.step(actions)
                     sm.advance()
 
