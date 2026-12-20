@@ -56,3 +56,24 @@ Full write-up: docs/experiments/cup_stacking_experiment_log.md sections 3b-3d an
 Same model, seed 7, h50, rerun: 41/50 -> 39/50; 8/50 episodes flip (3 fail->ok, 5 ok->fail, McNemar p=0.73).
 File: r1-improve3_h50_eval_seed7_rerun.jsonl (+ _outcomes). Per-episode outcomes are stochastic (GPU physics),
 so only compare totals / paired tests; per-episode or per-cell stories are mostly noise.
+
+## Final evaluations (2026-12-20, pre-registered in the log, section 9b)
+
+All h50, last checkpoint. Seed 2026 is held out and run once per model.
+
+| model | seed 7 | seed 42 | seed 2026 (100 ep) | files |
+|---|---|---|---|---|
+| r1-improve3, training seed 1000 | 41/50 | 42/50 | 81/100 | r1-improve3_h50_eval_seed{7,42,2026}.jsonl |
+| r1-improve3, training seed 2000 | 43/50 | 44/50 | 88/100 | r1-improve3-seed2000_h50_eval_seed{7,42,2026}.jsonl |
+| r1-improve3 TE (coeff 0.01) | 44/50 | 44/50 | not run | r1-improve3_te_eval_seed{7,42}.jsonl |
+
+- Training-seed noise: seed 2000 vs seed 1000 over the 200 paired episodes, 19 vs 8, p = 0.052.
+  About 5 points of success rate can come from training randomness alone.
+- TE vs h50 (seeds 7+42): 12 vs 7, p = 0.36. h50 is used for submission (simpler, faster).
+- Blue cup far from the robot (x < 8.85, 58 of 200 episodes): seed 1000 38/58 (66%), seed 2000 45/58 (78%);
+  near: 126/142 (89%) and 130/142 (92%). Exploratory.
+- Submission check: h50 config stored in the checkpoint (`scripts/flywheel/make_horizon_variant.py`) and run
+  with the unmodified course `scripts/rollout.py`: it reports n_action_steps=50; 8/10 on seed 7
+  (r1-improve3_h50variant_smoke_seed7_10ep.jsonl).
+- HF (private): `physical-ai-g3/act-cup-stacking-r1-improve3` (h50 config), `...-r1-improve3-seed2000`.
+- Statistics: `scripts/analysis/paired_mcnemar.py`.

@@ -15,6 +15,9 @@
 | r1-improve | `cup-stacking-r1-improve` | 83 | 同 r1 | 2000–8500、2800–6800 K | 取消（見 §2） | — |
 | r1-improve2 | `cup-stacking-r1-improve2` | 190 | 評測中心 ±0.12 m | 同 r1-improve | ACT 100k 步 | **28/50（56%）** |
 | r1-improve3 | `cup-stacking-r1-improve3` | 203 | 同 r1-improve2 + 缺口補錄 | 同上 | ACT 100k 步 | 31/50（推論 50 步：**42/50**） |
+| D1（DART） | `cup-stacking-r1-improve3-dart` | 226（訓練用 203） | 同 r1-improve3 | 同上 | ACT 100k 步 | 推論 50 步：**48/50**；保留 seed 2026：**96/100** |
+
+**繳交模型：D1，推論 50 步**（規則見 §9c，最終評測見 §3f）。
 
 推論步數（`--policy_action_horizon`）也會大幅影響成功率，見 §3c、§3d。所有數字與檔案：`results/`。
 
@@ -264,6 +267,27 @@ TE 只用來決定最後提交的推論設定，另在 seed 42 評一次，以 s
   移除「移除後兩個杯子的格子都仍 ≥ 5 集」的集，直到剩 203 集。移除的是第 192–216 集中的 23 集；
   結果兩個杯子都 16/16 格 ≥ 5。清單：`results/r1-improve3-dart/train_episodes.txt`。此決定沒有用到任何評測結果。
 
+## 3f. 最終評測（2026-12-20，依 §9b 事先登記；全部推論 50 步、最後 checkpoint）
+
+| 模型 | seed 7 | seed 42 | seed 2026（保留，100 局，只評一次） | 200 局合計 |
+|---|---|---|---|---|
+| D1（DART 資料） | 46/50 | 48/50 | 96/100 | 190（95%，Wilson 91–97%） |
+| r1-improve3（訓練 seed 1000） | 41/50 | 42/50 | 81/100 | 164（82%，76–87%） |
+| r1-improve3（訓練 seed 2000） | 43/50 | 44/50 | 88/100 | 175（87.5%，82–91%） |
+
+- **主要檢定（§9b）**：D1 vs r1-improve3 seed 1000，seed 7 + 2026 共 150 配對局：只有 D1 成功 28、只有 r1-improve3 成功 8，
+  exact McNemar **p = 0.0012**。D1 在這 150 局成功 142 > seed 2000 的 131（§9c 條件 b）；D1 vs seed 2000：19 vs 8，p = 0.052。
+- **訓練隨機性**：同資料、只換訓練 seed，200 配對局 19 vs 8，p = 0.052；光是訓練隨機性就可能差約 5 個百分點。
+- **失敗類型（200 局）**：「沒夾起來」D1 3 次，r1-improve3 25 次（seed 1000）與 20 次（seed 2000）。DART 針對的失敗幾乎消失。
+- **藍杯在遠側（x < 8.85，58 局）**：D1 95%，與近側相同；r1-improve3 66%（seed 1000）、78%（seed 2000）。探索性。
+- **TE vs 50 步**（seed 7 + 42）：88 vs 83/100，12 vs 7，p = 0.36，無顯著差異；繳交用 50 步。
+- **保留 seed 2026 與選模型用的 seed 一致**：r1-improve3 在 seed 7/42 為 82–84%，seed 2026 為 81%，沒有明顯的過度樂觀。
+- **限制**：D1 除了 DART 雜訊，還有不同的錄製 seed（1219）與挑選規則，沒有不加雜訊的對照（D0），
+  所以結論是「D1 資料集較好，且失敗類型的變化與 DART 預期一致」，不能單獨歸功於 DART。干擾測試見 §9d。
+- **繳交檢查**：`scripts/flywheel/make_horizon_variant.py` 把 n_action_steps 50 寫進 checkpoint，用課程原版
+  `scripts/rollout.py`（不加參數）確認讀到 50；seed 7 前 10 局 8/10（D1 正式評測同 10 局為 9/10，在評測雜訊內）。
+- 統計工具：`scripts/analysis/paired_mcnemar.py`。檔案：`results/r1-improve3/`、`results/r1-improve3-dart/`。
+
 ## 4. 狀態機（state machine）問題分析與修正
 
 所有診斷都用 `CUP_STACKING_SM_DEBUG=1`：在每個階段結束時印出手的位置、藍杯相對手的位置、藍杯高度與手指開度。
@@ -436,6 +460,34 @@ g3 版模擬器驗證（16 次，藍杯限制在角落格）：每集 705 幀（
    也就是事先登記的基準模型；**不**因 seed 2000 在 seed 2026 分數較高而改選它（那等於用保留集選模型）。
 4. seed 2026 的結果只用於上述規則與報告，不再用來調整任何設定；之後不再對任何已評過的模型重跑 seed 2026。
 
+**套用結果（2026-12-20 14:47）**：D1 seed 2026 = 96/100。(a) seed 7 + 2026 共 150 局：只有 D1 成功 28 局、
+只有 r1-improve3 成功 8 局，p = 0.0012，D1 較多 → 通過。(b) D1 在這 150 局成功 142，seed 2000 為 131 → 通過。
+**繳交 D1（h50）**，HF `physical-ai-g3/act-cup-stacking-r1-improve3-dart`。
+
+### 9d. 干擾測試與放寬範圍的壓力測試（2026-12-20 寫下，在任何正式結果之前）
+
+寫下時只跑過 seed 999 的 smoke test（各 5 局，只檢查程式能跑、杯子位置與 log 正確，成功率不採用）。
+這兩組結果**不用來選模型或設定**（繳交模型已由 §9c 決定），只用於報告與決定下一輪要不要錄更寬的資料。
+seed 3001、3002 之前從未用於錄製或評測。模型：D1 與 r1-improve3（seed 1000），都是最後 checkpoint、50 步。
+
+**A. 干擾測試（回答「D1 的進步是不是來自從錯誤中修正」，DART 的機制）**
+- 課程評測檔不變，seed 3002，每個模型 100 局。`scripts/rollout_save_frames.py --perturb_std 0.05
+  --perturb_steps 240`：前 240 步（4 秒，涵蓋接近與下降）對策略輸出的 7 個手臂關節目標加 AR(1) 雜訊
+  （係數 0.9，標準差 0.05 rad，比 D1 錄製用的 0.03 大）；雜訊只由 seed 與局號決定，兩個模型完全相同。
+- 主要檢定：100 個配對局，D1 vs r1-improve3 成功率，exact McNemar，雙尾 α = 0.05。
+- 描述性：各模型相對自己 seed 2026（無干擾、同分布、100 局）的下降幅度；失敗類型。
+  若 D1 在干擾下的優勢明顯大於無干擾時（seed 2026 差 15 個百分點），支持「D1 較會修正」；
+  若兩者下降幅度相近，D1 的進步較可能來自其他差異（錄製 seed、挑選），報告照實寫。
+- 限制：這不是 DART 的對照實驗（沒有 σ = 0 的 D0），只能檢驗機制是否一致。
+
+**B. 壓力測試（回答「排行榜若用沒看過的場景，成功率會掉多少」）**
+- `stress_eval/cup_stacking_eval_wide_pose.py`：杯子起點 ±0.10 → ±0.15 m（訓練資料約 ±0.12 m），燈光不變。
+- `stress_eval/cup_stacking_eval_wide_light.py`：亮度 2500–8000 → 1500–10000，色溫 3000–6500 → 2500–7500 K，杯子不變。
+- seed 3001，每個檔案、每個模型 50 局（共 4 組）。
+- 報告：各組成功率（Wilson 95% CI）；wide_pose 再分「兩個杯子都在公開範圍 ±0.10 內」與「至少一個在外」；
+  wide_light 分「亮度與色溫都在公開範圍內」與「在外」。D1 vs r1-improve3 的 McNemar 為次要。
+- 下一步的規則：若 D1 在「範圍外」的局成功率 < 70%，考慮錄更寬範圍的資料（下一輪飛輪）；否則不錄。
+
 ## 10. 新增的流程工具
 
 | 工具 | 用途 |
@@ -445,19 +497,24 @@ g3 版模擬器驗證（16 次，藍杯限制在角落格）：每集 705 幀（
 | `scripts/analysis/eval_summary.py` | 成功率 + 信賴區間、各格成功率、失敗類型、逐局配對比較 |
 | `scripts/datagen/dataset_card.py` | 把錄製來源（commit、任務、狀態機、seed、QC）寫進 `meta/g3_provenance.json` 與 HF 說明頁 |
 | `scripts/rollout_save_frames.py` 的 `outcomes.jsonl` | 每局失敗類型：沒夾起來 / 掉落 / 放歪 / 時間到還拿著，以及是否撞到粉杯 |
+| `scripts/analysis/paired_mcnemar.py` | 多個 seed 合併的逐局配對檢定；不能配對（seed、評測檔、場景不同）或重複計算同一個 seed 時拒絕 |
+| `scripts/flywheel/make_horizon_variant.py` | 複製 checkpoint，只改推論步數（50 步或 TE），權重逐位元相同；繳交用 |
+| `scripts/flywheel/eval_final.sh` | 事先登記的最終評測；同一模型（同名、同路徑、同權重、或中途當掉的）不能再跑 seed 2026 |
+| `scripts/flywheel/hf_upload.py` | 只傳到 physical-ai-g3、只建 private；拒絕公開 repo、舊 tag、新舊版本混在一起；上傳後逐檔比對 |
+| `scripts/rollout_save_frames.py --perturb_std` | 干擾測試：評測時對手臂目標加 AR(1) 雜訊（預設關閉），雜訊只由 seed 與局號決定 |
+| `stress_eval/` | 壓力測試用的評測檔副本（位置或燈光範圍放寬）；課程評測檔不變 |
 
 ---
 
 ## 11. 下一步
 
-（2026-12-19 更新；舊的 1、4、5 已完成，見 §3b–§3d）
+（2026-12-20 更新；最終評測已完成，見 §3f）
 
-GPU 排程（依序或並行）：
-1. r1-improve3 用訓練 seed 2000 重訓：量訓練隨機性（約 9 小時，已開始）。
-2. r1-improve3 50 步 seed 7 重跑：量評測隨機性（約 2 小時，已開始）。
-3. DART 試跑定 σ 與 N → 錄 D1 → QC / verify → 訓練（§9b）。
-4. 最終評測（每個模型 seed 7、42 各 50 局 + seed 2026 100 局，只評一次）：r1-improve3 seed 1000、seed 2000、D1。
-5. 之後才考慮 DAgger 接手錄製（`scripts/datagen/dagger_takeover.py`，已寫好、未實測）[2]。
+1. 干擾測試與壓力測試（§9d，GPU 約 3 小時，進行中）。
+2. 依壓力測試結果決定是否錄更寬範圍的資料（§9d 的 70% 規則）。
+3. 時間允許才做：不加雜訊的對照組 D0（約 15 小時），才能把效果單獨歸給 DART。
+4. 報告：課程視覺化工具的截圖、分工比例。
+5. DAgger 接手錄製（`scripts/datagen/dagger_takeover.py`）未測試，目前不做。
 
 ---
 
