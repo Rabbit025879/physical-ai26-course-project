@@ -17,3 +17,11 @@ improve3s2000_h50	2026	50	100	outputs/train/act_r1-improve3_b32_seed2000/checkpo
 d1dart_h50	7	50	50	outputs/train/act_r1-improve3-dart_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-131155.jsonl	outputs/rollout_frames/d1dart_h50_s7_20261220_131142
 d1dart_h50	42	50	50	outputs/train/act_r1-improve3-dart_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-140744.jsonl	outputs/rollout_frames/d1dart_h50_s42_20261220_140729
 d1dart_h50	2026	50	100	outputs/train/act_r1-improve3-dart_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-141742.jsonl	outputs/rollout_frames/d1dart_h50_s2026_20261220_141727
+d1_h50_perturb005	3002	50	100	outputs/train/act_r1-improve3-dart_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-151742.jsonl	outputs/rollout_frames/d1_h50_perturb005_s3002_20261220_151728
+improve3_h50_perturb005	3002	50	100	outputs/train/act_r1-improve3_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-170320.jsonl	outputs/rollout_frames/improve3_h50_perturb005_s3002_20261220_170308
+d1_h50_widepose	3001	50	50	outputs/train/act_r1-improve3-dart_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-174518.jsonl	outputs/rollout_frames/d1_h50_widepose_s3001_20261220_174505
+improve3_h50_widepose	3001	50	50	outputs/train/act_r1-improve3_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-175714.jsonl	outputs/rollout_frames/improve3_h50_widepose_s3001_20261220_175700
+d1_h50_widelight	3001	50	50	outputs/train/act_r1-improve3-dart_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-182318.jsonl	outputs/rollout_frames/d1_h50_widelight_s3001_20261220_182305
+improve3_h50_widelight	3001	50	50	outputs/train/act_r1-improve3_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-183242.jsonl	outputs/rollout_frames/improve3_h50_widelight_s3001_20261220_183228
+r1_frames	42	default	10	outputs/train/act_r1_b32/checkpoints/last/pretrained_model	outputs/rollout/20261220-184652.jsonl	outputs/rollout_frames/r1_frames_s42_20261220_184639
+r2balanced_frames	42	default	10	outputs/train/hf_act-cup-stacking-r2	outputs/rollout/20261220-184947.jsonl	outputs/rollout_frames/r2balanced_frames_s42_20261220_184934

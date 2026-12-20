@@ -1,0 +1,10 @@
+{"episode": 0, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.1563, -0.0191, 0.0025]}
+{"episode": 1, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.2908, 0.0187, 0.0025]}
+{"episode": 2, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0022, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.3462, 0.1339, 0.0025]}
+{"episode": 3, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.3022, -0.186, 0.0025]}
+{"episode": 4, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.1269, -0.1593, 0.0025]}
+{"episode": 5, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.1964, -0.1766, 0.0025]}
+{"episode": 6, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.243, -0.0795, 0.0025]}
+{"episode": 7, "status": "failed", "outcome": "dropped", "knocked_pink": false, "blue_max_lift": 0.1564, "pink_max_move": 0.0079, "final_blue_minus_pink": [0.0104, -0.1496, -0.0643]}
+{"episode": 8, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.136, 0.1042, 0.0025]}
+{"episode": 9, "status": "failed", "outcome": "never_lifted", "knocked_pink": false, "blue_max_lift": 0.0, "pink_max_move": 0.0, "final_blue_minus_pink": [-0.1953, -0.0517, 0.0025]}
