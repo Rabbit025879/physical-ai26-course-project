@@ -1,5 +1,8 @@
 """Record recovery demos: the trained policy drives until it goes wrong, then the state machine takes over.
 
+STATUS (2026-12-20): NOT TESTED and not used for any dataset or result in this repository.
+It has never been run end to end; check it on a few episodes before relying on it.
+
 Why: the ACT policy's remaining eval failures are mostly "never lifted": the hand comes down
 off-centre and pushes the blue cup away (docs/experiments/cup_stacking_experiment_log.md).
 The state-machine demos never show such states, so the policy never saw how to recover from
