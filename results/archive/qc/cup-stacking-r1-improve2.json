@@ -1,0 +1,4601 @@
+{
+ "dataset": "datasets/physical-ai-g3/cup-stacking-r1-improve2",
+ "good": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13,
+  14,
+  15,
+  16,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  32,
+  33,
+  34,
+  35,
+  36,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  46,
+  47,
+  48,
+  50,
+  51,
+  52,
+  53,
+  54,
+  56,
+  57,
+  59,
+  60,
+  61,
+  62,
+  63,
+  65,
+  66,
+  67,
+  69,
+  70,
+  71,
+  72,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  105,
+  106,
+  108,
+  109,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  118,
+  119,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  128,
+  129,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155,
+  156,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  167,
+  169,
+  170,
+  171,
+  172,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189
+ ],
+ "episodes": [
+  {
+   "episode": 0,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.003650665283203125,
+   "final_dz": 0.09241020679473877,
+   "push": 0.018775885924696922,
+   "pink_move": 0.0022352433297783136,
+   "grip_changes": 2,
+   "max_jump": 0.12455181777477264,
+   "roughness": 0.0008244730997830629,
+   "blue_start": [
+    8.876,
+    6.374
+   ],
+   "pink_start": [
+    9.056,
+    6.45
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.043437646699264094
+  },
+  {
+   "episode": 1,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00743865966796875,
+   "final_dz": 0.0920250415802002,
+   "push": 0.013249533250927925,
+   "pink_move": 0.004903506021946669,
+   "grip_changes": 2,
+   "max_jump": 0.09557849168777466,
+   "roughness": 0.0005350513965822756,
+   "blue_start": [
+    8.818,
+    6.456
+   ],
+   "pink_start": [
+    9.001,
+    6.47
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.039124640992182935
+  },
+  {
+   "episode": 2,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008008956909179688,
+   "final_dz": 0.09224975109100342,
+   "push": 0.019122783094644547,
+   "pink_move": 0.004648058209568262,
+   "grip_changes": 2,
+   "max_jump": 0.10990071296691895,
+   "roughness": 0.0006386258755810559,
+   "blue_start": [
+    8.902,
+    6.432
+   ],
+   "pink_start": [
+    9.096,
+    6.48
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.03198426441319073
+  },
+  {
+   "episode": 3,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00981760025024414,
+   "final_dz": 0.09218192100524902,
+   "push": 0.018298357725143433,
+   "pink_move": 0.004877835977822542,
+   "grip_changes": 2,
+   "max_jump": 0.1225721538066864,
+   "roughness": 0.0006052589742466807,
+   "blue_start": [
+    9.024,
+    6.4
+   ],
+   "pink_start": [
+    9.195,
+    6.481
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.02393905856998269
+  },
+  {
+   "episode": 4,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0045528411865234375,
+   "final_dz": 0.09219104051589966,
+   "push": 0.018913142383098602,
+   "pink_move": 0.0045614237897098064,
+   "grip_changes": 2,
+   "max_jump": 0.11319136619567871,
+   "roughness": 0.0006017801933921874,
+   "blue_start": [
+    8.959,
+    6.455
+   ],
+   "pink_start": [
+    9.099,
+    6.374
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 5,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0039043426513671875,
+   "final_dz": 0.09233307838439941,
+   "push": 0.023134158924221992,
+   "pink_move": 0.004308863077312708,
+   "grip_changes": 2,
+   "max_jump": 0.11250078678131104,
+   "roughness": 0.0006703968974761665,
+   "blue_start": [
+    8.878,
+    6.411
+   ],
+   "pink_start": [
+    9.031,
+    6.443
+   ],
+   "issues": [
+    "push(0.023)"
+   ],
+   "neighbours": 3,
+   "divergence": 0.021348855537281552
+  },
+  {
+   "episode": 6,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008668899536132812,
+   "final_dz": 0.09221500158309937,
+   "push": 0.015945294871926308,
+   "pink_move": 0.004968068562448025,
+   "grip_changes": 2,
+   "max_jump": 0.13083696365356445,
+   "roughness": 0.0008430301677435637,
+   "blue_start": [
+    8.925,
+    6.369
+   ],
+   "pink_start": [
+    9.129,
+    6.421
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.03411320993647678
+  },
+  {
+   "episode": 7,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.016687393188476562,
+   "final_dz": 0.0918344259262085,
+   "push": 0.014118395745754242,
+   "pink_move": 0.005589310545474291,
+   "grip_changes": 2,
+   "max_jump": 0.10332289338111877,
+   "roughness": 0.0006689674919471145,
+   "blue_start": [
+    8.85,
+    6.44
+   ],
+   "pink_start": [
+    9.108,
+    6.44
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.02812131954518715
+  },
+  {
+   "episode": 8,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00511932373046875,
+   "final_dz": 0.09215128421783447,
+   "push": 0.005471841897815466,
+   "pink_move": 0.006290316581726074,
+   "grip_changes": 2,
+   "max_jump": 0.11244344711303711,
+   "roughness": 0.0004646086017601192,
+   "blue_start": [
+    8.941,
+    6.538
+   ],
+   "pink_start": [
+    9.036,
+    6.421
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.02640265961876139
+  },
+  {
+   "episode": 9,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010555267333984375,
+   "final_dz": 0.09186196327209473,
+   "push": 0.014725704677402973,
+   "pink_move": 0.004539503250271082,
+   "grip_changes": 2,
+   "max_jump": 0.11333450675010681,
+   "roughness": 0.0005118761328049004,
+   "blue_start": [
+    9.002,
+    6.434
+   ],
+   "pink_start": [
+    9.122,
+    6.518
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.024755708003382698
+  },
+  {
+   "episode": 10,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0024805068969726562,
+   "final_dz": 0.09236079454421997,
+   "push": 0.012244852259755135,
+   "pink_move": 0.002011572942137718,
+   "grip_changes": 2,
+   "max_jump": 0.11100125312805176,
+   "roughness": 0.0005579323042184114,
+   "blue_start": [
+    9.022,
+    6.511
+   ],
+   "pink_start": [
+    9.148,
+    6.369
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 11,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005901336669921875,
+   "final_dz": 0.09213566780090332,
+   "push": 0.018005242571234703,
+   "pink_move": 0.005128034390509129,
+   "grip_changes": 2,
+   "max_jump": 0.11745533347129822,
+   "roughness": 0.0006844681338407099,
+   "blue_start": [
+    8.906,
+    6.406
+   ],
+   "pink_start": [
+    9.038,
+    6.4
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.028633039752749022
+  },
+  {
+   "episode": 12,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01924610137939453,
+   "final_dz": 0.09117352962493896,
+   "push": 0.016138067469000816,
+   "pink_move": 0.010756397619843483,
+   "grip_changes": 2,
+   "max_jump": 0.11029601097106934,
+   "roughness": 0.0006883842288516462,
+   "blue_start": [
+    8.839,
+    6.413
+   ],
+   "pink_start": [
+    9.056,
+    6.535
+   ],
+   "issues": [
+    "pink(0.011)",
+    "inconsistent(div=0.048 vs median 0.028, 2 nb)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.04848788778404317
+  },
+  {
+   "episode": 13,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0106658935546875,
+   "final_dz": 0.09186583757400513,
+   "push": 0.016259435564279556,
+   "pink_move": 0.005346169229596853,
+   "grip_changes": 2,
+   "max_jump": 0.10789796710014343,
+   "roughness": 0.0004936177865602076,
+   "blue_start": [
+    9.02,
+    6.452
+   ],
+   "pink_start": [
+    9.12,
+    6.558
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.029564214076667365
+  },
+  {
+   "episode": 14,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010003089904785156,
+   "final_dz": 0.09220361709594727,
+   "push": 0.018302107229828835,
+   "pink_move": 0.0044286479242146015,
+   "grip_changes": 2,
+   "max_jump": 0.12751264870166779,
+   "roughness": 0.0005885633872821927,
+   "blue_start": [
+    9.012,
+    6.388
+   ],
+   "pink_start": [
+    9.191,
+    6.478
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.027627047892492554
+  },
+  {
+   "episode": 15,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0036220550537109375,
+   "final_dz": 0.09249305725097656,
+   "push": 0.014452172443270683,
+   "pink_move": 0.00453429389744997,
+   "grip_changes": 2,
+   "max_jump": 0.10060405731201172,
+   "roughness": 0.0004357833240646869,
+   "blue_start": [
+    8.974,
+    6.566
+   ],
+   "pink_start": [
+    9.06,
+    6.424
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.05147156190757717
+  },
+  {
+   "episode": 16,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0057830810546875,
+   "final_dz": 0.09225684404373169,
+   "push": 0.01933669112622738,
+   "pink_move": 0.004474552348256111,
+   "grip_changes": 2,
+   "max_jump": 0.09036749601364136,
+   "roughness": 0.0005430885939858854,
+   "blue_start": [
+    8.838,
+    6.495
+   ],
+   "pink_start": [
+    9.015,
+    6.471
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.03459084482320274
+  },
+  {
+   "episode": 17,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010016441345214844,
+   "final_dz": 0.09209185838699341,
+   "push": 0.020782237872481346,
+   "pink_move": 0.004874287638813257,
+   "grip_changes": 2,
+   "max_jump": 0.09757322072982788,
+   "roughness": 0.0005108212353661656,
+   "blue_start": [
+    8.879,
+    6.471
+   ],
+   "pink_start": [
+    8.993,
+    6.563
+   ],
+   "issues": [
+    "push(0.021)"
+   ],
+   "neighbours": 3,
+   "divergence": 0.04100380208297994
+  },
+  {
+   "episode": 18,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007061004638671875,
+   "final_dz": 0.09227156639099121,
+   "push": 0.018214179202914238,
+   "pink_move": 0.004770680796355009,
+   "grip_changes": 2,
+   "max_jump": 0.1182740330696106,
+   "roughness": 0.0007062673103064299,
+   "blue_start": [
+    8.887,
+    6.398
+   ],
+   "pink_start": [
+    9.057,
+    6.536
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.02805081346829562
+  },
+  {
+   "episode": 19,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0033731460571289062,
+   "final_dz": 0.09239941835403442,
+   "push": 0.017712188884615898,
+   "pink_move": 0.0021350844763219357,
+   "grip_changes": 2,
+   "max_jump": 0.10580465197563171,
+   "roughness": 0.00046942918561398983,
+   "blue_start": [
+    9.003,
+    6.46
+   ],
+   "pink_start": [
+    9.099,
+    6.59
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.03027574731267426
+  },
+  {
+   "episode": 20,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008901596069335938,
+   "final_dz": 0.09202975034713745,
+   "push": 0.014919550158083439,
+   "pink_move": 0.004942749626934528,
+   "grip_changes": 2,
+   "max_jump": 0.09705856442451477,
+   "roughness": 0.00047643695143051445,
+   "blue_start": [
+    8.985,
+    6.496
+   ],
+   "pink_start": [
+    9.119,
+    6.544
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.03167922844463545
+  },
+  {
+   "episode": 21,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0021190643310546875,
+   "final_dz": 0.09236371517181396,
+   "push": 0.019090991467237473,
+   "pink_move": 0.001981962937861681,
+   "grip_changes": 2,
+   "max_jump": 0.13025854527950287,
+   "roughness": 0.0007964179967530072,
+   "blue_start": [
+    8.897,
+    6.364
+   ],
+   "pink_start": [
+    9.014,
+    6.518
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02609405597904698
+  },
+  {
+   "episode": 22,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0035605430603027344,
+   "final_dz": 0.09231966733932495,
+   "push": 0.016266955062747,
+   "pink_move": 0.004487920086830854,
+   "grip_changes": 2,
+   "max_jump": 0.11085748672485352,
+   "roughness": 0.0006035880651324987,
+   "blue_start": [
+    8.798,
+    6.429
+   ],
+   "pink_start": [
+    9.022,
+    6.404
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.028854673436326264
+  },
+  {
+   "episode": 23,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007350921630859375,
+   "final_dz": 0.09209078550338745,
+   "push": 0.012794421054422855,
+   "pink_move": 0.0049318172968924046,
+   "grip_changes": 2,
+   "max_jump": 0.09116053581237793,
+   "roughness": 0.000453888438642025,
+   "blue_start": [
+    8.913,
+    6.52
+   ],
+   "pink_start": [
+    9.066,
+    6.505
+   ],
+   "issues": [],
+   "neighbours": 6,
+   "divergence": 0.029010545496037387
+  },
+  {
+   "episode": 24,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010496139526367188,
+   "final_dz": 0.09188592433929443,
+   "push": 0.008476926013827324,
+   "pink_move": 0.005650250241160393,
+   "grip_changes": 2,
+   "max_jump": 0.0907599925994873,
+   "roughness": 0.00044041097862645984,
+   "blue_start": [
+    8.932,
+    6.542
+   ],
+   "pink_start": [
+    9.085,
+    6.494
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.03617741192086315
+  },
+  {
+   "episode": 25,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004337787628173828,
+   "final_dz": 0.09245574474334717,
+   "push": 0.013286867178976536,
+   "pink_move": 0.005055014044046402,
+   "grip_changes": 2,
+   "max_jump": 0.0922168493270874,
+   "roughness": 0.0004733560199383646,
+   "blue_start": [
+    8.95,
+    6.515
+   ],
+   "pink_start": [
+    9.123,
+    6.522
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.030235684127449834
+  },
+  {
+   "episode": 26,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00518798828125,
+   "final_dz": 0.09227913618087769,
+   "push": 0.01757306419312954,
+   "pink_move": 0.002409716136753559,
+   "grip_changes": 2,
+   "max_jump": 0.09422159194946289,
+   "roughness": 0.0005417750217020512,
+   "blue_start": [
+    8.849,
+    6.483
+   ],
+   "pink_start": [
+    9.057,
+    6.443
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02886712319663881
+  },
+  {
+   "episode": 27,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004195213317871094,
+   "final_dz": 0.09227436780929565,
+   "push": 0.017443912103772163,
+   "pink_move": 0.005759288556873798,
+   "grip_changes": 2,
+   "max_jump": 0.11119216680526733,
+   "roughness": 0.0006776421214453876,
+   "blue_start": [
+    8.914,
+    6.429
+   ],
+   "pink_start": [
+    9.114,
+    6.445
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.027652236232364277
+  },
+  {
+   "episode": 28,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0032176971435546875,
+   "final_dz": 0.09265875816345215,
+   "push": 0.016583172604441643,
+   "pink_move": 0.00454643415287137,
+   "grip_changes": 2,
+   "max_jump": 0.13292810320854187,
+   "roughness": 0.0008102366118691862,
+   "blue_start": [
+    8.918,
+    6.368
+   ],
+   "pink_start": [
+    9.144,
+    6.408
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.031503513222430946
+  },
+  {
+   "episode": 29,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0066471099853515625,
+   "final_dz": 0.09209060668945312,
+   "push": 0.01697695627808571,
+   "pink_move": 0.004900477360934019,
+   "grip_changes": 2,
+   "max_jump": 0.12265019118785858,
+   "roughness": 0.0006004969472996891,
+   "blue_start": [
+    8.992,
+    6.402
+   ],
+   "pink_start": [
+    9.143,
+    6.463
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.022058565136394464
+  },
+  {
+   "episode": 30,
+   "length": 595,
+   "success": false,
+   "final_dxy": 0.021045684814453125,
+   "final_dz": 0.09169149398803711,
+   "push": 0.017599845305085182,
+   "pink_move": 0.004360973369330168,
+   "grip_changes": 2,
+   "max_jump": 0.1126110851764679,
+   "roughness": 0.0007311079534702003,
+   "blue_start": [
+    8.852,
+    6.403
+   ],
+   "pink_start": [
+    9.128,
+    6.515
+   ],
+   "issues": [
+    "success(dxy=0.021,dz=0.092)"
+   ],
+   "neighbours": 1,
+   "divergence": 0.02131192770068689
+  },
+  {
+   "episode": 31,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.000392913818359375,
+   "final_dz": 0.09242504835128784,
+   "push": 0.018454721197485924,
+   "pink_move": 0.004142247140407562,
+   "grip_changes": 2,
+   "max_jump": 0.10510018467903137,
+   "roughness": 0.000624695501755923,
+   "blue_start": [
+    9.016,
+    6.462
+   ],
+   "pink_start": [
+    9.192,
+    6.381
+   ],
+   "issues": [
+    "inconsistent(div=0.046 vs median 0.028, 2 nb)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.04566351553115964
+  },
+  {
+   "episode": 32,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005743503570556641,
+   "final_dz": 0.09231841564178467,
+   "push": 0.016760308295488358,
+   "pink_move": 0.0030967453494668007,
+   "grip_changes": 2,
+   "max_jump": 0.09829527139663696,
+   "roughness": 0.0005762422806583345,
+   "blue_start": [
+    8.873,
+    6.467
+   ],
+   "pink_start": [
+    8.988,
+    6.563
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.028449907751378813
+  },
+  {
+   "episode": 33,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0062618255615234375,
+   "final_dz": 0.09216010570526123,
+   "push": 0.016587497666478157,
+   "pink_move": 0.004555161576718092,
+   "grip_changes": 2,
+   "max_jump": 0.10186001658439636,
+   "roughness": 0.0006224832613952458,
+   "blue_start": [
+    8.871,
+    6.454
+   ],
+   "pink_start": [
+    8.986,
+    6.435
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.034413346790469306
+  },
+  {
+   "episode": 34,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0034499168395996094,
+   "final_dz": 0.09233909845352173,
+   "push": 0.017230646684765816,
+   "pink_move": 0.00804147683084011,
+   "grip_changes": 2,
+   "max_jump": 0.1183316707611084,
+   "roughness": 0.0005434542545117438,
+   "blue_start": [
+    8.837,
+    6.494
+   ],
+   "pink_start": [
+    9.039,
+    6.404
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 35,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0015668869018554688,
+   "final_dz": 0.09245496988296509,
+   "push": 0.01670132391154766,
+   "pink_move": 0.002339330269023776,
+   "grip_changes": 2,
+   "max_jump": 0.12110447883605957,
+   "roughness": 0.0006549127865582705,
+   "blue_start": [
+    8.869,
+    6.44
+   ],
+   "pink_start": [
+    9.007,
+    6.367
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.025229158670602672
+  },
+  {
+   "episode": 36,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004272937774658203,
+   "final_dz": 0.09229981899261475,
+   "push": 0.015543835237622261,
+   "pink_move": 0.00573952728882432,
+   "grip_changes": 2,
+   "max_jump": 0.135536327958107,
+   "roughness": 0.0007165051065385342,
+   "blue_start": [
+    8.935,
+    6.368
+   ],
+   "pink_start": [
+    9.018,
+    6.447
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.026872789321932943
+  },
+  {
+   "episode": 37,
+   "length": 595,
+   "success": false,
+   "final_dxy": 0.020194053649902344,
+   "final_dz": 0.09132444858551025,
+   "push": 0.019030893221497536,
+   "pink_move": 0.004959817044436932,
+   "grip_changes": 2,
+   "max_jump": 0.11506268382072449,
+   "roughness": 0.0005645268829539418,
+   "blue_start": [
+    8.982,
+    6.425
+   ],
+   "pink_start": [
+    9.157,
+    6.589
+   ],
+   "issues": [
+    "success(dxy=0.020,dz=0.091)"
+   ],
+   "neighbours": 1,
+   "divergence": 0.04372175049638221
+  },
+  {
+   "episode": 38,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009789466857910156,
+   "final_dz": 0.09191560745239258,
+   "push": 0.01695825532078743,
+   "pink_move": 0.005969499237835407,
+   "grip_changes": 2,
+   "max_jump": 0.09797334671020508,
+   "roughness": 0.0005284309154376388,
+   "blue_start": [
+    8.918,
+    6.485
+   ],
+   "pink_start": [
+    9.079,
+    6.47
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.026053342752643704
+  },
+  {
+   "episode": 39,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0085601806640625,
+   "final_dz": 0.09203547239303589,
+   "push": 0.018305396661162376,
+   "pink_move": 0.005088811740279198,
+   "grip_changes": 2,
+   "max_jump": 0.12279149889945984,
+   "roughness": 0.0006541225011460483,
+   "blue_start": [
+    8.941,
+    6.397
+   ],
+   "pink_start": [
+    9.094,
+    6.427
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.03369473742788411
+  },
+  {
+   "episode": 40,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004978179931640625,
+   "final_dz": 0.09230929613113403,
+   "push": 0.014781730249524117,
+   "pink_move": 0.0022865147329866886,
+   "grip_changes": 2,
+   "max_jump": 0.11709877848625183,
+   "roughness": 0.0008669745875522494,
+   "blue_start": [
+    8.838,
+    6.382
+   ],
+   "pink_start": [
+    9.011,
+    6.474
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 41,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004639148712158203,
+   "final_dz": 0.09220695495605469,
+   "push": 0.013345319777727127,
+   "pink_move": 0.0044667599722743034,
+   "grip_changes": 2,
+   "max_jump": 0.11278867721557617,
+   "roughness": 0.0005098269321024418,
+   "blue_start": [
+    8.817,
+    6.478
+   ],
+   "pink_start": [
+    8.998,
+    6.389
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 42,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009099960327148438,
+   "final_dz": 0.09208250045776367,
+   "push": 0.015455694869160652,
+   "pink_move": 0.004826281685382128,
+   "grip_changes": 2,
+   "max_jump": 0.09375792741775513,
+   "roughness": 0.00046367134200409055,
+   "blue_start": [
+    8.927,
+    6.505
+   ],
+   "pink_start": [
+    9.046,
+    6.6
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.015435795045268604
+  },
+  {
+   "episode": 43,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0045013427734375,
+   "final_dz": 0.09227579832077026,
+   "push": 0.019432976841926575,
+   "pink_move": 0.00454321363940835,
+   "grip_changes": 2,
+   "max_jump": 0.09774020314216614,
+   "roughness": 0.0005600617150776088,
+   "blue_start": [
+    8.844,
+    6.456
+   ],
+   "pink_start": [
+    8.987,
+    6.542
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.029986421564503363
+  },
+  {
+   "episode": 44,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006321430206298828,
+   "final_dz": 0.09231001138687134,
+   "push": 0.018037429079413414,
+   "pink_move": 0.004780955612659454,
+   "grip_changes": 2,
+   "max_jump": 0.10547968745231628,
+   "roughness": 0.0005482182605192065,
+   "blue_start": [
+    8.958,
+    6.459
+   ],
+   "pink_start": [
+    8.991,
+    6.578
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 45,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006557464599609375,
+   "final_dz": 0.09210163354873657,
+   "push": 0.020117029547691345,
+   "pink_move": 0.004813432693481445,
+   "grip_changes": 2,
+   "max_jump": 0.11201691627502441,
+   "roughness": 0.0005385973490774632,
+   "blue_start": [
+    8.976,
+    6.434
+   ],
+   "pink_start": [
+    9.081,
+    6.479
+   ],
+   "issues": [
+    "push(0.020)"
+   ],
+   "neighbours": 1,
+   "divergence": 0.011129730332953235
+  },
+  {
+   "episode": 46,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012369155883789062,
+   "final_dz": 0.09212750196456909,
+   "push": 0.015789544209837914,
+   "pink_move": 0.004621244501322508,
+   "grip_changes": 2,
+   "max_jump": 0.10172855854034424,
+   "roughness": 0.0005797655321657658,
+   "blue_start": [
+    8.896,
+    6.465
+   ],
+   "pink_start": [
+    9.106,
+    6.467
+   ],
+   "issues": [],
+   "neighbours": 7,
+   "divergence": 0.026630987553165012
+  },
+  {
+   "episode": 47,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0075531005859375,
+   "final_dz": 0.09212124347686768,
+   "push": 0.012061167508363724,
+   "pink_move": 0.0014225414488464594,
+   "grip_changes": 2,
+   "max_jump": 0.09487757086753845,
+   "roughness": 0.00043224726687185466,
+   "blue_start": [
+    8.98,
+    6.508
+   ],
+   "pink_start": [
+    9.123,
+    6.592
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.0480772969519118
+  },
+  {
+   "episode": 48,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0027713775634765625,
+   "final_dz": 0.09241354465484619,
+   "push": 0.017958082258701324,
+   "pink_move": 0.0012859844136983156,
+   "grip_changes": 2,
+   "max_jump": 0.10661101341247559,
+   "roughness": 0.0005069277249276638,
+   "blue_start": [
+    9.01,
+    6.456
+   ],
+   "pink_start": [
+    9.088,
+    6.535
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.023679936250500758
+  },
+  {
+   "episode": 49,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.019852161407470703,
+   "final_dz": 0.0919114351272583,
+   "push": 0.020497845485806465,
+   "pink_move": 0.011333673261106014,
+   "grip_changes": 2,
+   "max_jump": 0.12899929285049438,
+   "roughness": 0.0007359629962593317,
+   "blue_start": [
+    9.024,
+    6.383
+   ],
+   "pink_start": [
+    9.216,
+    6.477
+   ],
+   "issues": [
+    "push(0.020)",
+    "pink(0.011)"
+   ],
+   "neighbours": 3,
+   "divergence": 0.03676164271154752
+  },
+  {
+   "episode": 50,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009683609008789062,
+   "final_dz": 0.09223133325576782,
+   "push": 0.019493984058499336,
+   "pink_move": 0.004609141498804092,
+   "grip_changes": 2,
+   "max_jump": 0.10933026671409607,
+   "roughness": 0.0005071294726803899,
+   "blue_start": [
+    9.01,
+    6.446
+   ],
+   "pink_start": [
+    8.99,
+    6.567
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02689633297520534
+  },
+  {
+   "episode": 51,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0017795562744140625,
+   "final_dz": 0.09240037202835083,
+   "push": 0.01785380393266678,
+   "pink_move": 0.0012605143710970879,
+   "grip_changes": 2,
+   "max_jump": 0.10521993041038513,
+   "roughness": 0.0006206395919434726,
+   "blue_start": [
+    9.02,
+    6.463
+   ],
+   "pink_start": [
+    9.144,
+    6.398
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.047430366314971856
+  },
+  {
+   "episode": 52,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009980201721191406,
+   "final_dz": 0.09222912788391113,
+   "push": 0.015374500304460526,
+   "pink_move": 0.007266574073582888,
+   "grip_changes": 2,
+   "max_jump": 0.1126132607460022,
+   "roughness": 0.0007421376067213714,
+   "blue_start": [
+    8.869,
+    6.412
+   ],
+   "pink_start": [
+    9.085,
+    6.577
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.026001708011996617
+  },
+  {
+   "episode": 53,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.013132095336914062,
+   "final_dz": 0.09174919128417969,
+   "push": 0.003655944252386689,
+   "pink_move": 0.005405070725828409,
+   "grip_changes": 2,
+   "max_jump": 0.0860106348991394,
+   "roughness": 0.0004316225240472704,
+   "blue_start": [
+    8.945,
+    6.537
+   ],
+   "pink_start": [
+    9.195,
+    6.592
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.035084474227684646
+  },
+  {
+   "episode": 54,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004322052001953125,
+   "final_dz": 0.09238290786743164,
+   "push": 0.009219449013471603,
+   "pink_move": 0.005770984571427107,
+   "grip_changes": 2,
+   "max_jump": 0.13291743397712708,
+   "roughness": 0.0005980764399282634,
+   "blue_start": [
+    9.023,
+    6.382
+   ],
+   "pink_start": [
+    9.004,
+    6.519
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.03277214128577422
+  },
+  {
+   "episode": 55,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0073604583740234375,
+   "final_dz": 0.09210819005966187,
+   "push": 0.020082630217075348,
+   "pink_move": 0.005286248400807381,
+   "grip_changes": 2,
+   "max_jump": 0.1213333010673523,
+   "roughness": 0.000708316860254854,
+   "blue_start": [
+    8.928,
+    6.397
+   ],
+   "pink_start": [
+    9.071,
+    6.439
+   ],
+   "issues": [
+    "push(0.020)"
+   ],
+   "neighbours": 3,
+   "divergence": 0.03694817341356409
+  },
+  {
+   "episode": 56,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008288383483886719,
+   "final_dz": 0.09222310781478882,
+   "push": 0.01679016463458538,
+   "pink_move": 0.007635502144694328,
+   "grip_changes": 2,
+   "max_jump": 0.10055440664291382,
+   "roughness": 0.0005805161199532449,
+   "blue_start": [
+    8.907,
+    6.471
+   ],
+   "pink_start": [
+    9.13,
+    6.554
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 57,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008144378662109375,
+   "final_dz": 0.09200984239578247,
+   "push": 0.019780544564127922,
+   "pink_move": 0.004919605329632759,
+   "grip_changes": 2,
+   "max_jump": 0.11150527000427246,
+   "roughness": 0.0006514355191029608,
+   "blue_start": [
+    8.876,
+    6.417
+   ],
+   "pink_start": [
+    9.019,
+    6.439
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.019122434781202173
+  },
+  {
+   "episode": 58,
+   "length": 595,
+   "success": false,
+   "final_dxy": 0.020344257354736328,
+   "final_dz": 0.09094846248626709,
+   "push": 0.019617896527051926,
+   "pink_move": 0.004664987791329622,
+   "grip_changes": 2,
+   "max_jump": 0.10393020510673523,
+   "roughness": 0.0005687624216079712,
+   "blue_start": [
+    8.978,
+    6.468
+   ],
+   "pink_start": [
+    9.2,
+    6.438
+   ],
+   "issues": [
+    "success(dxy=0.020,dz=0.091)"
+   ],
+   "neighbours": 4,
+   "divergence": 0.027480086116405195
+  },
+  {
+   "episode": 59,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008098602294921875,
+   "final_dz": 0.09201312065124512,
+   "push": 0.01785895600914955,
+   "pink_move": 0.0050316257402300835,
+   "grip_changes": 2,
+   "max_jump": 0.1046711802482605,
+   "roughness": 0.0004874169535469264,
+   "blue_start": [
+    9.004,
+    6.464
+   ],
+   "pink_start": [
+    9.108,
+    6.53
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.02864564428702094
+  },
+  {
+   "episode": 60,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.018266677856445312,
+   "final_dz": 0.09181404113769531,
+   "push": 0.01750314235687256,
+   "pink_move": 0.004718846641480923,
+   "grip_changes": 2,
+   "max_jump": 0.11148259043693542,
+   "roughness": 0.0006904316251166165,
+   "blue_start": [
+    8.859,
+    6.413
+   ],
+   "pink_start": [
+    9.158,
+    6.462
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.0400797219947223
+  },
+  {
+   "episode": 61,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005901336669921875,
+   "final_dz": 0.09217029809951782,
+   "push": 0.018085317686200142,
+   "pink_move": 0.0062761493027210236,
+   "grip_changes": 2,
+   "max_jump": 0.11529541015625,
+   "roughness": 0.00048298659385181963,
+   "blue_start": [
+    8.954,
+    6.535
+   ],
+   "pink_start": [
+    9.083,
+    6.407
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.05147156190757717
+  },
+  {
+   "episode": 62,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009737968444824219,
+   "final_dz": 0.0924331545829773,
+   "push": 0.015466132201254368,
+   "pink_move": 0.006260494235903025,
+   "grip_changes": 2,
+   "max_jump": 0.10142683982849121,
+   "roughness": 0.0006339956307783723,
+   "blue_start": [
+    8.89,
+    6.463
+   ],
+   "pink_start": [
+    9.124,
+    6.399
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.024964160067514365
+  },
+  {
+   "episode": 63,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.014951705932617188,
+   "final_dz": 0.09196597337722778,
+   "push": 0.014452061615884304,
+   "pink_move": 0.004269120283424854,
+   "grip_changes": 2,
+   "max_jump": 0.09192013740539551,
+   "roughness": 0.00040994054870679975,
+   "blue_start": [
+    8.949,
+    6.571
+   ],
+   "pink_start": [
+    9.036,
+    6.463
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 64,
+   "length": 595,
+   "success": false,
+   "final_dxy": 0.020809173583984375,
+   "final_dz": 0.09150415658950806,
+   "push": 0.0184953473508358,
+   "pink_move": 0.006351596675813198,
+   "grip_changes": 2,
+   "max_jump": 0.11093902587890625,
+   "roughness": 0.0007641288102604449,
+   "blue_start": [
+    8.845,
+    6.407
+   ],
+   "pink_start": [
+    9.147,
+    6.401
+   ],
+   "issues": [
+    "success(dxy=0.021,dz=0.092)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.03168720982192705
+  },
+  {
+   "episode": 65,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004703521728515625,
+   "final_dz": 0.09230095148086548,
+   "push": 0.012183052487671375,
+   "pink_move": 0.004475222434848547,
+   "grip_changes": 2,
+   "max_jump": 0.09645301103591919,
+   "roughness": 0.000517381529789418,
+   "blue_start": [
+    9.001,
+    6.502
+   ],
+   "pink_start": [
+    9.104,
+    6.432
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 66,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0058078765869140625,
+   "final_dz": 0.0921393632888794,
+   "push": 0.019808411598205566,
+   "pink_move": 0.004448443651199341,
+   "grip_changes": 2,
+   "max_jump": 0.11177283525466919,
+   "roughness": 0.0006908149225637317,
+   "blue_start": [
+    8.882,
+    6.416
+   ],
+   "pink_start": [
+    9.003,
+    6.412
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.02528606639703503
+  },
+  {
+   "episode": 67,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0059528350830078125,
+   "final_dz": 0.09213024377822876,
+   "push": 0.014793826267123222,
+   "pink_move": 0.00453401543200016,
+   "grip_changes": 2,
+   "max_jump": 0.10756969451904297,
+   "roughness": 0.0004996941424906254,
+   "blue_start": [
+    9.015,
+    6.516
+   ],
+   "pink_start": [
+    9.082,
+    6.398
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 68,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012501716613769531,
+   "final_dz": 0.09175485372543335,
+   "push": 0.02113937959074974,
+   "pink_move": 0.004725300706923008,
+   "grip_changes": 2,
+   "max_jump": 0.1273033618927002,
+   "roughness": 0.0006371813942678273,
+   "blue_start": [
+    8.804,
+    6.46
+   ],
+   "pink_start": [
+    9.042,
+    6.363
+   ],
+   "issues": [
+    "push(0.021)"
+   ],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 69,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01152944564819336,
+   "final_dz": 0.09219682216644287,
+   "push": 0.01644206792116165,
+   "pink_move": 0.004395623691380024,
+   "grip_changes": 2,
+   "max_jump": 0.10473060607910156,
+   "roughness": 0.000579576357267797,
+   "blue_start": [
+    8.988,
+    6.465
+   ],
+   "pink_start": [
+    9.195,
+    6.431
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.02357399440922866
+  },
+  {
+   "episode": 70,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007262229919433594,
+   "final_dz": 0.09218531847000122,
+   "push": 0.014812502078711987,
+   "pink_move": 0.0028525246307253838,
+   "grip_changes": 2,
+   "max_jump": 0.10206678509712219,
+   "roughness": 0.0005573794478550553,
+   "blue_start": [
+    8.913,
+    6.468
+   ],
+   "pink_start": [
+    9.117,
+    6.49
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.02516856108005514
+  },
+  {
+   "episode": 71,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005354881286621094,
+   "final_dz": 0.09220027923583984,
+   "push": 0.017095064744353294,
+   "pink_move": 0.0047348481602966785,
+   "grip_changes": 2,
+   "max_jump": 0.11694028973579407,
+   "roughness": 0.000518705986905843,
+   "blue_start": [
+    9.02,
+    6.418
+   ],
+   "pink_start": [
+    9.087,
+    6.541
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.02658219307707137
+  },
+  {
+   "episode": 72,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010983467102050781,
+   "final_dz": 0.09181517362594604,
+   "push": 0.0177080687135458,
+   "pink_move": 0.006404486019164324,
+   "grip_changes": 2,
+   "max_jump": 0.12406551837921143,
+   "roughness": 0.0009132326231338084,
+   "blue_start": [
+    8.882,
+    6.375
+   ],
+   "pink_start": [
+    9.149,
+    6.399
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.039818749788165506
+  },
+  {
+   "episode": 73,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008161544799804688,
+   "final_dz": 0.09223735332489014,
+   "push": 0.021222751587629318,
+   "pink_move": 0.002008662326261401,
+   "grip_changes": 2,
+   "max_jump": 0.11214748024940491,
+   "roughness": 0.0006511359242722392,
+   "blue_start": [
+    8.988,
+    6.434
+   ],
+   "pink_start": [
+    9.217,
+    6.404
+   ],
+   "issues": [
+    "push(0.021)",
+    "inconsistent(div=0.045 vs median 0.028, 3 nb)"
+   ],
+   "neighbours": 3,
+   "divergence": 0.04502226504037227
+  },
+  {
+   "episode": 74,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008440017700195312,
+   "final_dz": 0.09202456474304199,
+   "push": 0.018398107960820198,
+   "pink_move": 0.004620159510523081,
+   "grip_changes": 2,
+   "max_jump": 0.12481234967708588,
+   "roughness": 0.0008183751488104463,
+   "blue_start": [
+    8.877,
+    6.371
+   ],
+   "pink_start": [
+    9.002,
+    6.481
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02609405597904698
+  },
+  {
+   "episode": 75,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.003330230712890625,
+   "final_dz": 0.092323899269104,
+   "push": 0.007622238714247942,
+   "pink_move": 0.004872268997132778,
+   "grip_changes": 2,
+   "max_jump": 0.0884455144405365,
+   "roughness": 0.00046765845036134124,
+   "blue_start": [
+    8.883,
+    6.51
+   ],
+   "pink_start": [
+    9.067,
+    6.507
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.025572652408680164
+  },
+  {
+   "episode": 76,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009771347045898438,
+   "final_dz": 0.09198147058486938,
+   "push": 0.014275500550866127,
+   "pink_move": 0.005774359218776226,
+   "grip_changes": 2,
+   "max_jump": 0.09589150547981262,
+   "roughness": 0.00046497114817611873,
+   "blue_start": [
+    8.954,
+    6.501
+   ],
+   "pink_start": [
+    9.07,
+    6.583
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.020996412785655894
+  },
+  {
+   "episode": 77,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010408401489257812,
+   "final_dz": 0.09218448400497437,
+   "push": 0.016757456585764885,
+   "pink_move": 0.00566747086122632,
+   "grip_changes": 2,
+   "max_jump": 0.10124650597572327,
+   "roughness": 0.0005535085801966488,
+   "blue_start": [
+    8.902,
+    6.468
+   ],
+   "pink_start": [
+    9.088,
+    6.598
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 78,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0032854080200195312,
+   "final_dz": 0.09234189987182617,
+   "push": 0.010309782810509205,
+   "pink_move": 0.007481413893401623,
+   "grip_changes": 2,
+   "max_jump": 0.09697556495666504,
+   "roughness": 0.00043839646968990564,
+   "blue_start": [
+    8.981,
+    6.544
+   ],
+   "pink_start": [
+    9.097,
+    6.474
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.029996254488263124
+  },
+  {
+   "episode": 79,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0034170150756835938,
+   "final_dz": 0.09232848882675171,
+   "push": 0.017430810257792473,
+   "pink_move": 0.002361755119636655,
+   "grip_changes": 2,
+   "max_jump": 0.10670065879821777,
+   "roughness": 0.0006747474544681609,
+   "blue_start": [
+    8.853,
+    6.43
+   ],
+   "pink_start": [
+    9.069,
+    6.397
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.04246840729940838
+  },
+  {
+   "episode": 80,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0051441192626953125,
+   "final_dz": 0.09214669466018677,
+   "push": 0.010917897336184978,
+   "pink_move": 0.005056433379650116,
+   "grip_changes": 2,
+   "max_jump": 0.11076998710632324,
+   "roughness": 0.00046701024984940886,
+   "blue_start": [
+    8.896,
+    6.516
+   ],
+   "pink_start": [
+    9.004,
+    6.42
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.04631026542221662
+  },
+  {
+   "episode": 81,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00838470458984375,
+   "final_dz": 0.09219437837600708,
+   "push": 0.017705539241433144,
+   "pink_move": 0.0015635353047400713,
+   "grip_changes": 2,
+   "max_jump": 0.12608343362808228,
+   "roughness": 0.0006477540591731668,
+   "blue_start": [
+    8.965,
+    6.391
+   ],
+   "pink_start": [
+    9.155,
+    6.451
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.02875878950115293
+  },
+  {
+   "episode": 82,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01586627960205078,
+   "final_dz": 0.09182494878768921,
+   "push": 0.013531734235584736,
+   "pink_move": 0.005003161728382111,
+   "grip_changes": 2,
+   "max_jump": 0.09710845351219177,
+   "roughness": 0.00046170162386260927,
+   "blue_start": [
+    9.003,
+    6.5
+   ],
+   "pink_start": [
+    9.126,
+    6.499
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.0321492316560034
+  },
+  {
+   "episode": 83,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0071735382080078125,
+   "final_dz": 0.09228038787841797,
+   "push": 0.016739681363105774,
+   "pink_move": 0.006929846480488777,
+   "grip_changes": 2,
+   "max_jump": 0.13549676537513733,
+   "roughness": 0.0006420085555873811,
+   "blue_start": [
+    8.961,
+    6.365
+   ],
+   "pink_start": [
+    9.04,
+    6.494
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 84,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012911796569824219,
+   "final_dz": 0.09206068515777588,
+   "push": 0.01797112077474594,
+   "pink_move": 0.005051511339843273,
+   "grip_changes": 2,
+   "max_jump": 0.10307949781417847,
+   "roughness": 0.000508711498696357,
+   "blue_start": [
+    8.977,
+    6.472
+   ],
+   "pink_start": [
+    9.108,
+    6.576
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.032976460469332475
+  },
+  {
+   "episode": 85,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007978439331054688,
+   "final_dz": 0.09221118688583374,
+   "push": 0.01896287128329277,
+   "pink_move": 0.002379203215241432,
+   "grip_changes": 2,
+   "max_jump": 0.12182861566543579,
+   "roughness": 0.0006948666414245963,
+   "blue_start": [
+    8.918,
+    6.396
+   ],
+   "pink_start": [
+    9.15,
+    6.47
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 86,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01027679443359375,
+   "final_dz": 0.09221529960632324,
+   "push": 0.0170919019728899,
+   "pink_move": 0.005240727681666613,
+   "grip_changes": 2,
+   "max_jump": 0.10921928286552429,
+   "roughness": 0.0007012857240624726,
+   "blue_start": [
+    8.847,
+    6.414
+   ],
+   "pink_start": [
+    9.042,
+    6.57
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.036463091071054804
+  },
+  {
+   "episode": 87,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008184432983398438,
+   "final_dz": 0.09203803539276123,
+   "push": 0.01785297878086567,
+   "pink_move": 0.004900042898952961,
+   "grip_changes": 2,
+   "max_jump": 0.09530091285705566,
+   "roughness": 0.0005106377066113055,
+   "blue_start": [
+    8.918,
+    6.494
+   ],
+   "pink_start": [
+    9.069,
+    6.465
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.029375660869414177
+  },
+  {
+   "episode": 88,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007447242736816406,
+   "final_dz": 0.09203773736953735,
+   "push": 0.011797887273132801,
+   "pink_move": 0.005320883821696043,
+   "grip_changes": 2,
+   "max_jump": 0.10325908660888672,
+   "roughness": 0.0005019702366553247,
+   "blue_start": [
+    8.919,
+    6.508
+   ],
+   "pink_start": [
+    9.054,
+    6.433
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.02696198904359941
+  },
+  {
+   "episode": 89,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004276275634765625,
+   "final_dz": 0.09230750799179077,
+   "push": 0.009058952331542969,
+   "pink_move": 0.00402007857337594,
+   "grip_changes": 2,
+   "max_jump": 0.11000776290893555,
+   "roughness": 0.0005065914010629058,
+   "blue_start": [
+    8.982,
+    6.538
+   ],
+   "pink_start": [
+    9.149,
+    6.382
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 90,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010095596313476562,
+   "final_dz": 0.09208017587661743,
+   "push": 0.01586618646979332,
+   "pink_move": 0.00484471907839179,
+   "grip_changes": 2,
+   "max_jump": 0.11546507477760315,
+   "roughness": 0.0008617552812211215,
+   "blue_start": [
+    8.812,
+    6.373
+   ],
+   "pink_start": [
+    9.092,
+    6.4
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 91,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006615638732910156,
+   "final_dz": 0.09219986200332642,
+   "push": 0.014354249462485313,
+   "pink_move": 0.00429005641490221,
+   "grip_changes": 2,
+   "max_jump": 0.09125876426696777,
+   "roughness": 0.00044548886944539845,
+   "blue_start": [
+    8.976,
+    6.525
+   ],
+   "pink_start": [
+    9.088,
+    6.492
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.028339839101293667
+  },
+  {
+   "episode": 92,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007678985595703125,
+   "final_dz": 0.09224742650985718,
+   "push": 0.018431514501571655,
+   "pink_move": 0.002159982919692993,
+   "grip_changes": 2,
+   "max_jump": 0.1087380051612854,
+   "roughness": 0.0005631583626382053,
+   "blue_start": [
+    9.006,
+    6.447
+   ],
+   "pink_start": [
+    9.214,
+    6.507
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 93,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.013711929321289062,
+   "final_dz": 0.09160321950912476,
+   "push": 0.01800304651260376,
+   "pink_move": 0.004173864144831896,
+   "grip_changes": 2,
+   "max_jump": 0.10173439979553223,
+   "roughness": 0.0006519571761600673,
+   "blue_start": [
+    8.789,
+    6.41
+   ],
+   "pink_start": [
+    9.032,
+    6.432
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.02453391323627632
+  },
+  {
+   "episode": 94,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0037317276000976562,
+   "final_dz": 0.09250378608703613,
+   "push": 0.01633385568857193,
+   "pink_move": 0.010974301025271416,
+   "grip_changes": 2,
+   "max_jump": 0.12486249208450317,
+   "roughness": 0.0009168735705316067,
+   "blue_start": [
+    8.872,
+    6.369
+   ],
+   "pink_start": [
+    9.115,
+    6.448
+   ],
+   "issues": [
+    "pink(0.011)"
+   ],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 95,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0059528350830078125,
+   "final_dz": 0.09233158826828003,
+   "push": 0.016047250479459763,
+   "pink_move": 0.005356558132916689,
+   "grip_changes": 2,
+   "max_jump": 0.12771737575531006,
+   "roughness": 0.0005525797023437917,
+   "blue_start": [
+    8.999,
+    6.386
+   ],
+   "pink_start": [
+    9.016,
+    6.498
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.03277214128577422
+  },
+  {
+   "episode": 96,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0072803497314453125,
+   "final_dz": 0.09215950965881348,
+   "push": 0.016917681321501732,
+   "pink_move": 0.005416796077042818,
+   "grip_changes": 2,
+   "max_jump": 0.129484623670578,
+   "roughness": 0.0007631531334482133,
+   "blue_start": [
+    8.925,
+    6.373
+   ],
+   "pink_start": [
+    9.017,
+    6.456
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.026872789321932943
+  },
+  {
+   "episode": 97,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0059490203857421875,
+   "final_dz": 0.09231758117675781,
+   "push": 0.018399864435195923,
+   "pink_move": 0.002946888329461217,
+   "grip_changes": 2,
+   "max_jump": 0.11074495315551758,
+   "roughness": 0.0005491127376444638,
+   "blue_start": [
+    8.931,
+    6.497
+   ],
+   "pink_start": [
+    9.047,
+    6.392
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.03252733486374685
+  },
+  {
+   "episode": 98,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01032257080078125,
+   "final_dz": 0.09215140342712402,
+   "push": 0.019457509741187096,
+   "pink_move": 0.00530444597825408,
+   "grip_changes": 2,
+   "max_jump": 0.10299086570739746,
+   "roughness": 0.0005795054603368044,
+   "blue_start": [
+    8.85,
+    6.448
+   ],
+   "pink_start": [
+    9.009,
+    6.602
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 99,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009908676147460938,
+   "final_dz": 0.09221553802490234,
+   "push": 0.012668386101722717,
+   "pink_move": 0.0029463889077305794,
+   "grip_changes": 2,
+   "max_jump": 0.09140858054161072,
+   "roughness": 0.0004932020674459636,
+   "blue_start": [
+    8.882,
+    6.503
+   ],
+   "pink_start": [
+    9.082,
+    6.553
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.019923465687291655
+  },
+  {
+   "episode": 100,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.003635406494140625,
+   "final_dz": 0.0922592282295227,
+   "push": 0.003748226212337613,
+   "pink_move": 0.00488234031945467,
+   "grip_changes": 2,
+   "max_jump": 0.12719225883483887,
+   "roughness": 0.000462680880445987,
+   "blue_start": [
+    8.973,
+    6.541
+   ],
+   "pink_start": [
+    9.009,
+    6.386
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02069009503575216
+  },
+  {
+   "episode": 101,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00525665283203125,
+   "final_dz": 0.09229230880737305,
+   "push": 0.019411304965615273,
+   "pink_move": 0.0034176132176071405,
+   "grip_changes": 2,
+   "max_jump": 0.1153717041015625,
+   "roughness": 0.0006290115998126566,
+   "blue_start": [
+    8.934,
+    6.417
+   ],
+   "pink_start": [
+    9.124,
+    6.509
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 102,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006344795227050781,
+   "final_dz": 0.09225267171859741,
+   "push": 0.019916316494345665,
+   "pink_move": 0.004676801152527332,
+   "grip_changes": 2,
+   "max_jump": 0.11671853065490723,
+   "roughness": 0.0006388199399225414,
+   "blue_start": [
+    8.907,
+    6.408
+   ],
+   "pink_start": [
+    9.004,
+    6.511
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.019934552344917995
+  },
+  {
+   "episode": 103,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.015753746032714844,
+   "final_dz": 0.09151726961135864,
+   "push": 0.018982648849487305,
+   "pink_move": 0.0056271906942129135,
+   "grip_changes": 2,
+   "max_jump": 0.10650745034217834,
+   "roughness": 0.000725199468433857,
+   "blue_start": [
+    8.83,
+    6.414
+   ],
+   "pink_start": [
+    9.123,
+    6.42
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.023857828263814246
+  },
+  {
+   "episode": 104,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.016077041625976562,
+   "final_dz": 0.09165960550308228,
+   "push": 0.017765166237950325,
+   "pink_move": 0.005285258404910564,
+   "grip_changes": 2,
+   "max_jump": 0.09388789534568787,
+   "roughness": 0.0004972632741555572,
+   "blue_start": [
+    8.957,
+    6.501
+   ],
+   "pink_start": [
+    9.215,
+    6.576
+   ],
+   "issues": [
+    "inconsistent(div=0.050 vs median 0.028, 2 nb)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.05019899629212887
+  },
+  {
+   "episode": 105,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012165069580078125,
+   "final_dz": 0.09210747480392456,
+   "push": 0.016018930822610855,
+   "pink_move": 0.0015923123573884368,
+   "grip_changes": 2,
+   "max_jump": 0.10638260841369629,
+   "roughness": 0.0007057164912112057,
+   "blue_start": [
+    8.824,
+    6.419
+   ],
+   "pink_start": [
+    9.033,
+    6.403
+   ],
+   "issues": [],
+   "neighbours": 6,
+   "divergence": 0.025358655618773707
+  },
+  {
+   "episode": 106,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00493621826171875,
+   "final_dz": 0.0924680233001709,
+   "push": 0.014462911523878574,
+   "pink_move": 0.004810518119484186,
+   "grip_changes": 2,
+   "max_jump": 0.12780830264091492,
+   "roughness": 0.0007330359658226371,
+   "blue_start": [
+    8.936,
+    6.384
+   ],
+   "pink_start": [
+    9.208,
+    6.423
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 107,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.015108108520507812,
+   "final_dz": 0.09206807613372803,
+   "push": 0.02069392241537571,
+   "pink_move": 0.009193936362862587,
+   "grip_changes": 2,
+   "max_jump": 0.11771988868713379,
+   "roughness": 0.0005675501306541264,
+   "blue_start": [
+    8.942,
+    6.411
+   ],
+   "pink_start": [
+    9.027,
+    6.515
+   ],
+   "issues": [
+    "push(0.021)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.025035437247036798
+  },
+  {
+   "episode": 108,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.011133193969726562,
+   "final_dz": 0.09189045429229736,
+   "push": 0.01634739339351654,
+   "pink_move": 0.006090260576456785,
+   "grip_changes": 2,
+   "max_jump": 0.12272322177886963,
+   "roughness": 0.0009413185180164874,
+   "blue_start": [
+    8.846,
+    6.368
+   ],
+   "pink_start": [
+    9.138,
+    6.371
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.03786188006595088
+  },
+  {
+   "episode": 109,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.015874385833740234,
+   "final_dz": 0.09203869104385376,
+   "push": 0.01682998612523079,
+   "pink_move": 0.004659639671444893,
+   "grip_changes": 2,
+   "max_jump": 0.1039469838142395,
+   "roughness": 0.0005960657726973295,
+   "blue_start": [
+    8.948,
+    6.466
+   ],
+   "pink_start": [
+    9.168,
+    6.44
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.02591158345227692
+  },
+  {
+   "episode": 110,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007838249206542969,
+   "final_dz": 0.09204375743865967,
+   "push": 0.02065315842628479,
+   "pink_move": 0.005103145260363817,
+   "grip_changes": 2,
+   "max_jump": 0.11483845114707947,
+   "roughness": 0.0006862555746920407,
+   "blue_start": [
+    8.919,
+    6.415
+   ],
+   "pink_start": [
+    9.055,
+    6.414
+   ],
+   "issues": [
+    "push(0.021)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.025945585797865833
+  },
+  {
+   "episode": 111,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009215354919433594,
+   "final_dz": 0.09219139814376831,
+   "push": 0.013353654183447361,
+   "pink_move": 0.0033930318895727396,
+   "grip_changes": 2,
+   "max_jump": 0.08605971932411194,
+   "roughness": 0.0004126746498513967,
+   "blue_start": [
+    8.978,
+    6.547
+   ],
+   "pink_start": [
+    9.156,
+    6.555
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 112,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008564949035644531,
+   "final_dz": 0.09221583604812622,
+   "push": 0.013546538539230824,
+   "pink_move": 0.0021428661420941353,
+   "grip_changes": 2,
+   "max_jump": 0.09784582257270813,
+   "roughness": 0.0005258470773696899,
+   "blue_start": [
+    8.946,
+    6.493
+   ],
+   "pink_start": [
+    9.171,
+    6.503
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.034235023226210616
+  },
+  {
+   "episode": 113,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01619720458984375,
+   "final_dz": 0.09156531095504761,
+   "push": 0.016590967774391174,
+   "pink_move": 0.005638949107378721,
+   "grip_changes": 2,
+   "max_jump": 0.10551261901855469,
+   "roughness": 0.000578300328925252,
+   "blue_start": [
+    8.825,
+    6.47
+   ],
+   "pink_start": [
+    9.1,
+    6.426
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.033520549236757985
+  },
+  {
+   "episode": 114,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005870819091796875,
+   "final_dz": 0.09232127666473389,
+   "push": 0.01809953898191452,
+   "pink_move": 0.005928506143391132,
+   "grip_changes": 2,
+   "max_jump": 0.11939767003059387,
+   "roughness": 0.0007646774756722152,
+   "blue_start": [
+    8.92,
+    6.399
+   ],
+   "pink_start": [
+    9.057,
+    6.372
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.031229007498865636
+  },
+  {
+   "episode": 115,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.014552116394042969,
+   "final_dz": 0.0921211838722229,
+   "push": 0.01734747365117073,
+   "pink_move": 0.004542339127510786,
+   "grip_changes": 2,
+   "max_jump": 0.09526717662811279,
+   "roughness": 0.00054101028945297,
+   "blue_start": [
+    8.885,
+    6.486
+   ],
+   "pink_start": [
+    9.082,
+    6.465
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.022366408619234182
+  },
+  {
+   "episode": 116,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004643440246582031,
+   "final_dz": 0.09221863746643066,
+   "push": 0.018566427752375603,
+   "pink_move": 0.005086984485387802,
+   "grip_changes": 2,
+   "max_jump": 0.120938241481781,
+   "roughness": 0.0005349214770831168,
+   "blue_start": [
+    9.01,
+    6.403
+   ],
+   "pink_start": [
+    9.116,
+    6.544
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.026649951505199474
+  },
+  {
+   "episode": 117,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006611824035644531,
+   "final_dz": 0.09226036071777344,
+   "push": 0.02045397274196148,
+   "pink_move": 0.002347819972783327,
+   "grip_changes": 2,
+   "max_jump": 0.1091327965259552,
+   "roughness": 0.000605256122071296,
+   "blue_start": [
+    8.892,
+    6.437
+   ],
+   "pink_start": [
+    9.079,
+    6.473
+   ],
+   "issues": [
+    "push(0.020)"
+   ],
+   "neighbours": 3,
+   "divergence": 0.026823101284753643
+  },
+  {
+   "episode": 118,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0054569244384765625,
+   "final_dz": 0.09216517210006714,
+   "push": 0.012960596941411495,
+   "pink_move": 0.004407699219882488,
+   "grip_changes": 2,
+   "max_jump": 0.09139907360076904,
+   "roughness": 0.0004918939084745944,
+   "blue_start": [
+    8.884,
+    6.503
+   ],
+   "pink_start": [
+    9.093,
+    6.499
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.030283735433889285
+  },
+  {
+   "episode": 119,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007755279541015625,
+   "final_dz": 0.09205585718154907,
+   "push": 0.011705550365149975,
+   "pink_move": 0.009612476453185081,
+   "grip_changes": 2,
+   "max_jump": 0.10560131072998047,
+   "roughness": 0.00047208674368448555,
+   "blue_start": [
+    8.905,
+    6.529
+   ],
+   "pink_start": [
+    9.06,
+    6.452
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.034627973185468966
+  },
+  {
+   "episode": 120,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012862205505371094,
+   "final_dz": 0.0920594334602356,
+   "push": 0.016322553157806396,
+   "pink_move": 0.007276180200278759,
+   "grip_changes": 2,
+   "max_jump": 0.09806984663009644,
+   "roughness": 0.0006300195236690342,
+   "blue_start": [
+    8.823,
+    6.446
+   ],
+   "pink_start": [
+    9.049,
+    6.512
+   ],
+   "issues": [
+    "inconsistent(div=0.053 vs median 0.028, 2 nb)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.05271305354427871
+  },
+  {
+   "episode": 121,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00933837890625,
+   "final_dz": 0.09200763702392578,
+   "push": 0.010469738394021988,
+   "pink_move": 0.0044611068442463875,
+   "grip_changes": 2,
+   "max_jump": 0.08886104822158813,
+   "roughness": 0.0004467382386792451,
+   "blue_start": [
+    8.888,
+    6.518
+   ],
+   "pink_start": [
+    9.081,
+    6.543
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.023809488405735466
+  },
+  {
+   "episode": 122,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010000228881835938,
+   "final_dz": 0.09205996990203857,
+   "push": 0.01752193458378315,
+   "pink_move": 0.004311534576117992,
+   "grip_changes": 2,
+   "max_jump": 0.10904932022094727,
+   "roughness": 0.0005867296713404357,
+   "blue_start": [
+    8.889,
+    6.486
+   ],
+   "pink_start": [
+    9.024,
+    6.403
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.04631026542221662
+  },
+  {
+   "episode": 123,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0036449432373046875,
+   "final_dz": 0.09226441383361816,
+   "push": 0.01855122298002243,
+   "pink_move": 0.005287067499011755,
+   "grip_changes": 2,
+   "max_jump": 0.11380505561828613,
+   "roughness": 0.0005237567238509655,
+   "blue_start": [
+    8.979,
+    6.427
+   ],
+   "pink_start": [
+    9.047,
+    6.517
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 124,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.015185832977294922,
+   "final_dz": 0.09192544221878052,
+   "push": 0.01281273178756237,
+   "pink_move": 0.006724129896610975,
+   "grip_changes": 2,
+   "max_jump": 0.11023783683776855,
+   "roughness": 0.0006098207086324692,
+   "blue_start": [
+    8.921,
+    6.503
+   ],
+   "pink_start": [
+    9.172,
+    6.389
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 125,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.008412361145019531,
+   "final_dz": 0.09199458360671997,
+   "push": 0.016309119760990143,
+   "pink_move": 0.00863879919052124,
+   "grip_changes": 2,
+   "max_jump": 0.12069177627563477,
+   "roughness": 0.0006902451859787107,
+   "blue_start": [
+    8.889,
+    6.466
+   ],
+   "pink_start": [
+    9.146,
+    6.366
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.024964160067514365
+  },
+  {
+   "episode": 126,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012291908264160156,
+   "final_dz": 0.09224951267242432,
+   "push": 0.019317196682095528,
+   "pink_move": 0.003625681158155203,
+   "grip_changes": 2,
+   "max_jump": 0.10998883843421936,
+   "roughness": 0.0005821703816764057,
+   "blue_start": [
+    8.943,
+    6.439
+   ],
+   "pink_start": [
+    9.176,
+    6.531
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.02821412938152207
+  },
+  {
+   "episode": 127,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012334823608398438,
+   "final_dz": 0.09196895360946655,
+   "push": 0.021489763632416725,
+   "pink_move": 0.010150357149541378,
+   "grip_changes": 2,
+   "max_jump": 0.13154786825180054,
+   "roughness": 0.0007384840282611549,
+   "blue_start": [
+    8.928,
+    6.367
+   ],
+   "pink_start": [
+    9.082,
+    6.414
+   ],
+   "issues": [
+    "push(0.021)",
+    "pink(0.010)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.04283115816955008
+  },
+  {
+   "episode": 128,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0077953338623046875,
+   "final_dz": 0.09203165769577026,
+   "push": 0.004902515094727278,
+   "pink_move": 0.004687763750553131,
+   "grip_changes": 2,
+   "max_jump": 0.08607721328735352,
+   "roughness": 0.0004496053443290293,
+   "blue_start": [
+    8.935,
+    6.55
+   ],
+   "pink_start": [
+    9.078,
+    6.484
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.0315099689105773
+  },
+  {
+   "episode": 129,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.014570236206054688,
+   "final_dz": 0.09219276905059814,
+   "push": 0.01968758925795555,
+   "pink_move": 0.008444779552519321,
+   "grip_changes": 2,
+   "max_jump": 0.12957358360290527,
+   "roughness": 0.0006322239642031491,
+   "blue_start": [
+    8.981,
+    6.38
+   ],
+   "pink_start": [
+    9.144,
+    6.517
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.030374679449644955
+  },
+  {
+   "episode": 130,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00522613525390625,
+   "final_dz": 0.09224474430084229,
+   "push": 0.02100408636033535,
+   "pink_move": 0.004135424736887217,
+   "grip_changes": 2,
+   "max_jump": 0.12803512811660767,
+   "roughness": 0.0007016393938101828,
+   "blue_start": [
+    8.98,
+    6.386
+   ],
+   "pink_start": [
+    9.158,
+    6.379
+   ],
+   "issues": [
+    "push(0.021)"
+   ],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 131,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006506919860839844,
+   "final_dz": 0.09222143888473511,
+   "push": 0.014814767986536026,
+   "pink_move": 0.0017459277296438813,
+   "grip_changes": 2,
+   "max_jump": 0.11017230153083801,
+   "roughness": 0.0007112310850061476,
+   "blue_start": [
+    8.83,
+    6.402
+   ],
+   "pink_start": [
+    9.016,
+    6.422
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.025869285308751086
+  },
+  {
+   "episode": 132,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009035110473632812,
+   "final_dz": 0.09218704700469971,
+   "push": 0.016386568546295166,
+   "pink_move": 0.004658509977161884,
+   "grip_changes": 2,
+   "max_jump": 0.10455843806266785,
+   "roughness": 0.0006249796133488417,
+   "blue_start": [
+    8.878,
+    6.448
+   ],
+   "pink_start": [
+    9.16,
+    6.493
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.0400797219947223
+  },
+  {
+   "episode": 133,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007598876953125,
+   "final_dz": 0.09205782413482666,
+   "push": 0.016010183840990067,
+   "pink_move": 0.004337791353464127,
+   "grip_changes": 2,
+   "max_jump": 0.11532878875732422,
+   "roughness": 0.0004778647853527218,
+   "blue_start": [
+    9.004,
+    6.516
+   ],
+   "pink_start": [
+    9.02,
+    6.383
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02069009503575216
+  },
+  {
+   "episode": 134,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010557174682617188,
+   "final_dz": 0.09180855751037598,
+   "push": 0.010657479986548424,
+   "pink_move": 0.005027651321142912,
+   "grip_changes": 2,
+   "max_jump": 0.09023547172546387,
+   "roughness": 0.00044486139086075127,
+   "blue_start": [
+    8.919,
+    6.534
+   ],
+   "pink_start": [
+    9.068,
+    6.499
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.021026731451468855
+  },
+  {
+   "episode": 135,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.010253429412841797,
+   "final_dz": 0.0921279788017273,
+   "push": 0.01844458281993866,
+   "pink_move": 0.0035844421945512295,
+   "grip_changes": 2,
+   "max_jump": 0.12055402994155884,
+   "roughness": 0.0006487464415840805,
+   "blue_start": [
+    8.933,
+    6.401
+   ],
+   "pink_start": [
+    9.04,
+    6.601
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.024492959546817777
+  },
+  {
+   "episode": 136,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0027866363525390625,
+   "final_dz": 0.09235548973083496,
+   "push": 0.017736028879880905,
+   "pink_move": 0.005324719939380884,
+   "grip_changes": 2,
+   "max_jump": 0.12758326530456543,
+   "roughness": 0.0007342973840422928,
+   "blue_start": [
+    8.805,
+    6.42
+   ],
+   "pink_start": [
+    9.063,
+    6.374
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.028230783260781506
+  },
+  {
+   "episode": 137,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0063724517822265625,
+   "final_dz": 0.0921441912651062,
+   "push": 0.018207695335149765,
+   "pink_move": 0.005760289262980223,
+   "grip_changes": 2,
+   "max_jump": 0.1094520092010498,
+   "roughness": 0.0007637357921339571,
+   "blue_start": [
+    8.829,
+    6.405
+   ],
+   "pink_start": [
+    9.049,
+    6.392
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.03251348331201006
+  },
+  {
+   "episode": 138,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.013207435607910156,
+   "final_dz": 0.09231871366500854,
+   "push": 0.018100159242749214,
+   "pink_move": 0.007397739216685295,
+   "grip_changes": 2,
+   "max_jump": 0.11347299814224243,
+   "roughness": 0.0007236891542561352,
+   "blue_start": [
+    8.875,
+    6.408
+   ],
+   "pink_start": [
+    9.133,
+    6.545
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02131192770068689
+  },
+  {
+   "episode": 139,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0063457489013671875,
+   "final_dz": 0.09214997291564941,
+   "push": 0.01829882338643074,
+   "pink_move": 0.004691284615546465,
+   "grip_changes": 2,
+   "max_jump": 0.11423733830451965,
+   "roughness": 0.000630106485914439,
+   "blue_start": [
+    8.881,
+    6.411
+   ],
+   "pink_start": [
+    9.032,
+    6.509
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.023086476428300855
+  },
+  {
+   "episode": 140,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.016298294067382812,
+   "final_dz": 0.09199810028076172,
+   "push": 0.017696822062134743,
+   "pink_move": 0.005239678546786308,
+   "grip_changes": 2,
+   "max_jump": 0.09866711497306824,
+   "roughness": 0.0006453065434470773,
+   "blue_start": [
+    8.79,
+    6.423
+   ],
+   "pink_start": [
+    9.05,
+    6.48
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 141,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0071258544921875,
+   "final_dz": 0.09214961528778076,
+   "push": 0.017189888283610344,
+   "pink_move": 0.006659806706011295,
+   "grip_changes": 2,
+   "max_jump": 0.11770045757293701,
+   "roughness": 0.0004958759527653456,
+   "blue_start": [
+    8.99,
+    6.419
+   ],
+   "pink_start": [
+    8.995,
+    6.555
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.02689633297520534
+  },
+  {
+   "episode": 142,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0018100738525390625,
+   "final_dz": 0.09243190288543701,
+   "push": 0.018684765323996544,
+   "pink_move": 0.0066864159889519215,
+   "grip_changes": 2,
+   "max_jump": 0.0987539291381836,
+   "roughness": 0.0005685830838046968,
+   "blue_start": [
+    8.949,
+    6.505
+   ],
+   "pink_start": [
+    9.199,
+    6.421
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.028808484450370687
+  },
+  {
+   "episode": 143,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0057582855224609375,
+   "final_dz": 0.09228086471557617,
+   "push": 0.017563944682478905,
+   "pink_move": 0.004429749678820372,
+   "grip_changes": 2,
+   "max_jump": 0.11311089992523193,
+   "roughness": 0.0005453245248645544,
+   "blue_start": [
+    8.989,
+    6.431
+   ],
+   "pink_start": [
+    9.1,
+    6.471
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.011129730332953235
+  },
+  {
+   "episode": 144,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.004054069519042969,
+   "final_dz": 0.0923241376876831,
+   "push": 0.015992436558008194,
+   "pink_move": 0.0029853815212845802,
+   "grip_changes": 2,
+   "max_jump": 0.12923887372016907,
+   "roughness": 0.000870506395585835,
+   "blue_start": [
+    8.885,
+    6.366
+   ],
+   "pink_start": [
+    9.135,
+    6.41
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.036970706369676115
+  },
+  {
+   "episode": 145,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.00250244140625,
+   "final_dz": 0.09240347146987915,
+   "push": 0.014300522394478321,
+   "pink_move": 0.0029971585609018803,
+   "grip_changes": 2,
+   "max_jump": 0.10184884071350098,
+   "roughness": 0.000535771541763097,
+   "blue_start": [
+    8.922,
+    6.493
+   ],
+   "pink_start": [
+    9.064,
+    6.414
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.03211283758935881
+  },
+  {
+   "episode": 146,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005462646484375,
+   "final_dz": 0.09221357107162476,
+   "push": 0.01755956932902336,
+   "pink_move": 0.0049536824226379395,
+   "grip_changes": 2,
+   "max_jump": 0.12183070182800293,
+   "roughness": 0.0005556656396947801,
+   "blue_start": [
+    9.015,
+    6.403
+   ],
+   "pink_start": [
+    9.11,
+    6.522
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.025791706810590162
+  },
+  {
+   "episode": 147,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0120391845703125,
+   "final_dz": 0.09222286939620972,
+   "push": 0.014016760513186455,
+   "pink_move": 0.009461524896323681,
+   "grip_changes": 2,
+   "max_jump": 0.11811885237693787,
+   "roughness": 0.0009009339846670628,
+   "blue_start": [
+    8.825,
+    6.37
+   ],
+   "pink_start": [
+    8.993,
+    6.57
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 148,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0029735565185546875,
+   "final_dz": 0.09258419275283813,
+   "push": 0.008056674152612686,
+   "pink_move": 0.004279877990484238,
+   "grip_changes": 2,
+   "max_jump": 0.08755061030387878,
+   "roughness": 0.00047122393152676523,
+   "blue_start": [
+    9.017,
+    6.533
+   ],
+   "pink_start": [
+    9.201,
+    6.461
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.020100465947519595
+  },
+  {
+   "episode": 149,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01015615463256836,
+   "final_dz": 0.09195321798324585,
+   "push": 0.01698784902691841,
+   "pink_move": 0.0012526940554380417,
+   "grip_changes": 2,
+   "max_jump": 0.1252421736717224,
+   "roughness": 0.0006256091874092817,
+   "blue_start": [
+    9.005,
+    6.394
+   ],
+   "pink_start": [
+    9.21,
+    6.445
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.028779692802765777
+  },
+  {
+   "episode": 150,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.013462066650390625,
+   "final_dz": 0.09218162298202515,
+   "push": 0.019473858177661896,
+   "pink_move": 0.007746764924377203,
+   "grip_changes": 2,
+   "max_jump": 0.12727603316307068,
+   "roughness": 0.000641401915345341,
+   "blue_start": [
+    8.971,
+    6.382
+   ],
+   "pink_start": [
+    8.998,
+    6.602
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 151,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0067768096923828125,
+   "final_dz": 0.09217828512191772,
+   "push": 0.017706405371427536,
+   "pink_move": 0.004950086586177349,
+   "grip_changes": 2,
+   "max_jump": 0.11882448196411133,
+   "roughness": 0.0008110895869322121,
+   "blue_start": [
+    8.806,
+    6.376
+   ],
+   "pink_start": [
+    9.008,
+    6.374
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.027612795730189342
+  },
+  {
+   "episode": 152,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012747764587402344,
+   "final_dz": 0.0920136570930481,
+   "push": 0.01661309227347374,
+   "pink_move": 0.0035261756274849176,
+   "grip_changes": 2,
+   "max_jump": 0.10424882173538208,
+   "roughness": 0.0005533760413527489,
+   "blue_start": [
+    8.951,
+    6.465
+   ],
+   "pink_start": [
+    9.145,
+    6.51
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.028005850935086424
+  },
+  {
+   "episode": 153,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.003654956817626953,
+   "final_dz": 0.09233307838439941,
+   "push": 0.018178895115852356,
+   "pink_move": 0.0022029909305274487,
+   "grip_changes": 2,
+   "max_jump": 0.12840263545513153,
+   "roughness": 0.0008195816189981997,
+   "blue_start": [
+    8.905,
+    6.374
+   ],
+   "pink_start": [
+    9.113,
+    6.369
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 154,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006343841552734375,
+   "final_dz": 0.09232020378112793,
+   "push": 0.01647845096886158,
+   "pink_move": 0.0076211849227547646,
+   "grip_changes": 2,
+   "max_jump": 0.11937117576599121,
+   "roughness": 0.0006001240690238774,
+   "blue_start": [
+    8.861,
+    6.493
+   ],
+   "pink_start": [
+    9.096,
+    6.378
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 155,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0035343170166015625,
+   "final_dz": 0.09239035844802856,
+   "push": 0.01789906807243824,
+   "pink_move": 0.004281588364392519,
+   "grip_changes": 2,
+   "max_jump": 0.12367969751358032,
+   "roughness": 0.0006045864429324865,
+   "blue_start": [
+    8.994,
+    6.397
+   ],
+   "pink_start": [
+    9.171,
+    6.477
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.02159880407386178
+  },
+  {
+   "episode": 156,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.011031150817871094,
+   "final_dz": 0.09188634157180786,
+   "push": 0.015430078841745853,
+   "pink_move": 0.004339136183261871,
+   "grip_changes": 2,
+   "max_jump": 0.09823104739189148,
+   "roughness": 0.0005788439302705228,
+   "blue_start": [
+    8.904,
+    6.48
+   ],
+   "pink_start": [
+    9.157,
+    6.475
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 157,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0047473907470703125,
+   "final_dz": 0.09234172105789185,
+   "push": 0.022727491334080696,
+   "pink_move": 0.01078024972230196,
+   "grip_changes": 2,
+   "max_jump": 0.129573792219162,
+   "roughness": 0.0006844854797236621,
+   "blue_start": [
+    9.02,
+    6.382
+   ],
+   "pink_start": [
+    9.111,
+    6.49
+   ],
+   "issues": [
+    "push(0.023)",
+    "pink(0.011)"
+   ],
+   "neighbours": 1,
+   "divergence": 0.0425779970549047
+  },
+  {
+   "episode": 158,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0064792633056640625,
+   "final_dz": 0.09213054180145264,
+   "push": 0.019198693335056305,
+   "pink_move": 0.004306333605200052,
+   "grip_changes": 2,
+   "max_jump": 0.10451905429363251,
+   "roughness": 0.0005717906169593334,
+   "blue_start": [
+    8.977,
+    6.467
+   ],
+   "pink_start": [
+    9.136,
+    6.39
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 159,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005339145660400391,
+   "final_dz": 0.09230512380599976,
+   "push": 0.01980259083211422,
+   "pink_move": 0.00468701496720314,
+   "grip_changes": 2,
+   "max_jump": 0.11851370334625244,
+   "roughness": 0.0006369749316945672,
+   "blue_start": [
+    8.914,
+    6.404
+   ],
+   "pink_start": [
+    9.072,
+    6.511
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.033923784335193975
+  },
+  {
+   "episode": 160,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01143646240234375,
+   "final_dz": 0.09201526641845703,
+   "push": 0.013582221232354641,
+   "pink_move": 0.005368503741919994,
+   "grip_changes": 2,
+   "max_jump": 0.09127691388130188,
+   "roughness": 0.0004420892510097474,
+   "blue_start": [
+    8.94,
+    6.517
+   ],
+   "pink_start": [
+    9.049,
+    6.588
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.02110105723690746
+  },
+  {
+   "episode": 161,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0048732757568359375,
+   "final_dz": 0.09218770265579224,
+   "push": 0.010278379544615746,
+   "pink_move": 0.004399008583277464,
+   "grip_changes": 2,
+   "max_jump": 0.12024974822998047,
+   "roughness": 0.00048481542035005987,
+   "blue_start": [
+    8.88,
+    6.535
+   ],
+   "pink_start": [
+    8.999,
+    6.369
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 162,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0052661895751953125,
+   "final_dz": 0.09218138456344604,
+   "push": 0.0197340976446867,
+   "pink_move": 0.005218380596488714,
+   "grip_changes": 2,
+   "max_jump": 0.11206108331680298,
+   "roughness": 0.0005851950263604522,
+   "blue_start": [
+    8.926,
+    6.428
+   ],
+   "pink_start": [
+    9.001,
+    6.522
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.02421144955864292
+  },
+  {
+   "episode": 163,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007091522216796875,
+   "final_dz": 0.09217464923858643,
+   "push": 0.019246887415647507,
+   "pink_move": 0.004343406297266483,
+   "grip_changes": 2,
+   "max_jump": 0.11238527297973633,
+   "roughness": 0.0006323870620690286,
+   "blue_start": [
+    8.931,
+    6.427
+   ],
+   "pink_start": [
+    9.17,
+    6.507
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.028996390072570648
+  },
+  {
+   "episode": 164,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006809234619140625,
+   "final_dz": 0.09229207038879395,
+   "push": 0.01988391950726509,
+   "pink_move": 0.004159559961408377,
+   "grip_changes": 2,
+   "max_jump": 0.116151362657547,
+   "roughness": 0.0005891571054235101,
+   "blue_start": [
+    8.919,
+    6.413
+   ],
+   "pink_start": [
+    9.003,
+    6.589
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.018937337894555335
+  },
+  {
+   "episode": 165,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0023221969604492188,
+   "final_dz": 0.09232616424560547,
+   "push": 0.02272293157875538,
+   "pink_move": 0.0079257283359766,
+   "grip_changes": 2,
+   "max_jump": 0.135035440325737,
+   "roughness": 0.0006745292339473963,
+   "blue_start": [
+    8.96,
+    6.366
+   ],
+   "pink_start": [
+    9.178,
+    6.508
+   ],
+   "issues": [
+    "push(0.023)"
+   ],
+   "neighbours": 1,
+   "divergence": 0.023835962744099874
+  },
+  {
+   "episode": 166,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0013289451599121094,
+   "final_dz": 0.09238559007644653,
+   "push": 0.020969195291399956,
+   "pink_move": 0.006918554659932852,
+   "grip_changes": 2,
+   "max_jump": 0.12502285838127136,
+   "roughness": 0.0007234883378259838,
+   "blue_start": [
+    8.887,
+    6.376
+   ],
+   "pink_start": [
+    9.051,
+    6.583
+   ],
+   "issues": [
+    "push(0.021)"
+   ],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 167,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0055065155029296875,
+   "final_dz": 0.0922430157661438,
+   "push": 0.010780030861496925,
+   "pink_move": 0.006030851975083351,
+   "grip_changes": 2,
+   "max_jump": 0.1025547981262207,
+   "roughness": 0.0005571087822318077,
+   "blue_start": [
+    9.0,
+    6.473
+   ],
+   "pink_start": [
+    9.195,
+    6.426
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.01961811372955304
+  },
+  {
+   "episode": 168,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.014603137969970703,
+   "final_dz": 0.09181296825408936,
+   "push": 0.020415551960468292,
+   "pink_move": 0.01091902144253254,
+   "grip_changes": 2,
+   "max_jump": 0.10616827011108398,
+   "roughness": 0.0004840019973926246,
+   "blue_start": [
+    9.015,
+    6.542
+   ],
+   "pink_start": [
+    9.079,
+    6.438
+   ],
+   "issues": [
+    "push(0.020)",
+    "pink(0.011)"
+   ],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 169,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0058765411376953125,
+   "final_dz": 0.09220987558364868,
+   "push": 0.015624088235199451,
+   "pink_move": 0.007235842756927013,
+   "grip_changes": 2,
+   "max_jump": 0.0932336151599884,
+   "roughness": 0.0005477756494656205,
+   "blue_start": [
+    8.809,
+    6.463
+   ],
+   "pink_start": [
+    9.056,
+    6.486
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.04491342259152588
+  },
+  {
+   "episode": 170,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007038116455078125,
+   "final_dz": 0.092074453830719,
+   "push": 0.014691219665110111,
+   "pink_move": 0.004504537209868431,
+   "grip_changes": 2,
+   "max_jump": 0.09866073727607727,
+   "roughness": 0.0005333873559720814,
+   "blue_start": [
+    9.018,
+    6.49
+   ],
+   "pink_start": [
+    9.173,
+    6.407
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.03570772105009988
+  },
+  {
+   "episode": 171,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0108795166015625,
+   "final_dz": 0.09198892116546631,
+   "push": 0.014463411644101143,
+   "pink_move": 0.004528360441327095,
+   "grip_changes": 2,
+   "max_jump": 0.09556049108505249,
+   "roughness": 0.0005692752311006188,
+   "blue_start": [
+    8.849,
+    6.468
+   ],
+   "pink_start": [
+    8.998,
+    6.505
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.03252628376105956
+  },
+  {
+   "episode": 172,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006130218505859375,
+   "final_dz": 0.09212106466293335,
+   "push": 0.01925443299114704,
+   "pink_move": 0.004804243333637714,
+   "grip_changes": 2,
+   "max_jump": 0.10982933640480042,
+   "roughness": 0.0006586415693163872,
+   "blue_start": [
+    8.872,
+    6.422
+   ],
+   "pink_start": [
+    9.022,
+    6.431
+   ],
+   "issues": [],
+   "neighbours": 5,
+   "divergence": 0.02106153237329757
+  },
+  {
+   "episode": 173,
+   "length": 595,
+   "success": false,
+   "final_dxy": 0.02018451690673828,
+   "final_dz": 0.09168589115142822,
+   "push": 0.0216916985809803,
+   "pink_move": 0.005248828791081905,
+   "grip_changes": 2,
+   "max_jump": 0.09911274909973145,
+   "roughness": 0.0006164594669826329,
+   "blue_start": [
+    8.848,
+    6.459
+   ],
+   "pink_start": [
+    9.14,
+    6.438
+   ],
+   "issues": [
+    "success(dxy=0.020,dz=0.092)",
+    "push(0.022)"
+   ],
+   "neighbours": 1,
+   "divergence": 0.02027976884894693
+  },
+  {
+   "episode": 174,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006954193115234375,
+   "final_dz": 0.09216552972793579,
+   "push": 0.01685822568833828,
+   "pink_move": 0.004704008810222149,
+   "grip_changes": 2,
+   "max_jump": 0.10910406708717346,
+   "roughness": 0.0005164267495274544,
+   "blue_start": [
+    9.012,
+    6.444
+   ],
+   "pink_start": [
+    9.148,
+    6.583
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.03067494842485758
+  },
+  {
+   "episode": 175,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.006608009338378906,
+   "final_dz": 0.09206181764602661,
+   "push": 0.017985345795750618,
+   "pink_move": 0.005581608973443508,
+   "grip_changes": 2,
+   "max_jump": 0.11566948890686035,
+   "roughness": 0.0006707538850605488,
+   "blue_start": [
+    8.882,
+    6.419
+   ],
+   "pink_start": [
+    9.022,
+    6.379
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.025875831970932062
+  },
+  {
+   "episode": 176,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.01889801025390625,
+   "final_dz": 0.09218519926071167,
+   "push": 0.017043862491846085,
+   "pink_move": 0.005802024155855179,
+   "grip_changes": 2,
+   "max_jump": 0.10224559903144836,
+   "roughness": 0.0006273830076679587,
+   "blue_start": [
+    8.843,
+    6.439
+   ],
+   "pink_start": [
+    9.107,
+    6.572
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.026001708011996617
+  },
+  {
+   "episode": 177,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0196685791015625,
+   "final_dz": 0.09176433086395264,
+   "push": 0.015237169340252876,
+   "pink_move": 0.004411384463310242,
+   "grip_changes": 2,
+   "max_jump": 0.11915382742881775,
+   "roughness": 0.0008709747344255447,
+   "blue_start": [
+    8.826,
+    6.371
+   ],
+   "pink_start": [
+    9.145,
+    6.393
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.026605192489999655
+  },
+  {
+   "episode": 178,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0070648193359375,
+   "final_dz": 0.0921207070350647,
+   "push": 0.011772086843848228,
+   "pink_move": 0.005199813283979893,
+   "grip_changes": 2,
+   "max_jump": 0.09515872597694397,
+   "roughness": 0.0004961734521202743,
+   "blue_start": [
+    9.019,
+    6.51
+   ],
+   "pink_start": [
+    9.18,
+    6.467
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.020100465947519595
+  },
+  {
+   "episode": 179,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.0033621788024902344,
+   "final_dz": 0.0923660397529602,
+   "push": 0.016400611028075218,
+   "pink_move": 0.005559595301747322,
+   "grip_changes": 2,
+   "max_jump": 0.10804605484008789,
+   "roughness": 0.0007200002437457442,
+   "blue_start": [
+    8.798,
+    6.394
+   ],
+   "pink_start": [
+    9.04,
+    6.397
+   ],
+   "issues": [],
+   "neighbours": 7,
+   "divergence": 0.0248340635560938
+  },
+  {
+   "episode": 180,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.001102447509765625,
+   "final_dz": 0.09240555763244629,
+   "push": 0.01763555221259594,
+   "pink_move": 0.006750022992491722,
+   "grip_changes": 2,
+   "max_jump": 0.09621566534042358,
+   "roughness": 0.0004797330475412309,
+   "blue_start": [
+    8.933,
+    6.494
+   ],
+   "pink_start": [
+    9.038,
+    6.534
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 181,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.007266044616699219,
+   "final_dz": 0.09229457378387451,
+   "push": 0.01024356484413147,
+   "pink_move": 0.00446200231090188,
+   "grip_changes": 2,
+   "max_jump": 0.09245789051055908,
+   "roughness": 0.00045333782327361405,
+   "blue_start": [
+    8.964,
+    6.516
+   ],
+   "pink_start": [
+    9.2,
+    6.591
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.03141917873976732
+  },
+  {
+   "episode": 182,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.005621910095214844,
+   "final_dz": 0.09234750270843506,
+   "push": 0.01918650045990944,
+   "pink_move": 0.005082400981336832,
+   "grip_changes": 2,
+   "max_jump": 0.11373302340507507,
+   "roughness": 0.0006297740619629622,
+   "blue_start": [
+    8.892,
+    6.415
+   ],
+   "pink_start": [
+    9.009,
+    6.59
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.01338171624229289
+  },
+  {
+   "episode": 183,
+   "length": 595,
+   "success": false,
+   "final_dxy": 0.04025840759277344,
+   "final_dz": 0.08632814884185791,
+   "push": 0.013941099867224693,
+   "pink_move": 0.004997290205210447,
+   "grip_changes": 2,
+   "max_jump": 0.08737635612487793,
+   "roughness": 0.0004857103922404349,
+   "blue_start": [
+    8.867,
+    6.51
+   ],
+   "pink_start": [
+    9.115,
+    6.55
+   ],
+   "issues": [
+    "success(dxy=0.040,dz=0.086)"
+   ],
+   "neighbours": 2,
+   "divergence": 0.014496200092738335
+  },
+  {
+   "episode": 184,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.013227462768554688,
+   "final_dz": 0.09231406450271606,
+   "push": 0.01739261858165264,
+   "pink_move": 0.005070141050964594,
+   "grip_changes": 2,
+   "max_jump": 0.0862337052822113,
+   "roughness": 0.00046681571984663606,
+   "blue_start": [
+    8.904,
+    6.529
+   ],
+   "pink_start": [
+    9.117,
+    6.559
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.03529147002651977
+  },
+  {
+   "episode": 185,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009754180908203125,
+   "final_dz": 0.09208959341049194,
+   "push": 0.014591606333851814,
+   "pink_move": 0.00665660435333848,
+   "grip_changes": 2,
+   "max_jump": 0.09282103180885315,
+   "roughness": 0.0005022115656174719,
+   "blue_start": [
+    8.894,
+    6.5
+   ],
+   "pink_start": [
+    9.184,
+    6.533
+   ],
+   "issues": [],
+   "neighbours": 0,
+   "divergence": null
+  },
+  {
+   "episode": 186,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009085655212402344,
+   "final_dz": 0.09206163883209229,
+   "push": 0.01625179499387741,
+   "pink_move": 0.004594760946929455,
+   "grip_changes": 2,
+   "max_jump": 0.0885055661201477,
+   "roughness": 0.0004464461235329509,
+   "blue_start": [
+    8.904,
+    6.518
+   ],
+   "pink_start": [
+    9.075,
+    6.559
+   ],
+   "issues": [],
+   "neighbours": 4,
+   "divergence": 0.027431608610204425
+  },
+  {
+   "episode": 187,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.012081146240234375,
+   "final_dz": 0.09203565120697021,
+   "push": 0.01375273335725069,
+   "pink_move": 0.006246632430702448,
+   "grip_changes": 2,
+   "max_jump": 0.08702585101127625,
+   "roughness": 0.00042292039142921567,
+   "blue_start": [
+    8.886,
+    6.537
+   ],
+   "pink_start": [
+    9.015,
+    6.542
+   ],
+   "issues": [],
+   "neighbours": 1,
+   "divergence": 0.03340696765071092
+  },
+  {
+   "episode": 188,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.009301185607910156,
+   "final_dz": 0.09199565649032593,
+   "push": 0.013858075253665447,
+   "pink_move": 0.004766487050801516,
+   "grip_changes": 2,
+   "max_jump": 0.0945446789264679,
+   "roughness": 0.000519044988323003,
+   "blue_start": [
+    8.875,
+    6.485
+   ],
+   "pink_start": [
+    9.006,
+    6.54
+   ],
+   "issues": [],
+   "neighbours": 3,
+   "divergence": 0.03201654224216731
+  },
+  {
+   "episode": 189,
+   "length": 595,
+   "success": true,
+   "final_dxy": 0.019014358520507812,
+   "final_dz": 0.09192043542861938,
+   "push": 0.01231190375983715,
+   "pink_move": 0.006275685504078865,
+   "grip_changes": 2,
+   "max_jump": 0.08576107025146484,
+   "roughness": 0.0004829035315196961,
+   "blue_start": [
+    8.868,
+    6.519
+   ],
+   "pink_start": [
+    9.042,
+    6.56
+   ],
+   "issues": [],
+   "neighbours": 2,
+   "divergence": 0.0390435123272861
+  }
+ ]
+}
